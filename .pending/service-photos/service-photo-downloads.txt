@@ -1,0 +1,110 @@
+Shutterstock photos for the service pages (download each into ~/Downloads)
+
+  1. Allergic Skin Reactions (banner): https://www.shutterstock.com/image-photo/2679950629
+  2. Dry Skin Treatment (photo): https://www.shutterstock.com/image-photo/2839749133
+  3. Excessive Sweating (photo): https://www.shutterstock.com/image-photo/2304488147
+  4. Wart Treatment (photo): https://www.shutterstock.com/image-photo/2588328665
+  5. Mole Checks & Removal (banner): https://www.shutterstock.com/image-photo/2674491377
+  6. Mole Checks & Removal (photo): https://www.shutterstock.com/image-photo/2739403511
+  7. Basal Cell Carcinoma (banner): https://www.shutterstock.com/image-photo/2577652263
+  8. Basal Cell Carcinoma (photo): https://www.shutterstock.com/image-photo/2479434247
+  9. Squamous Cell Carcinoma (banner): https://www.shutterstock.com/image-photo/4209760971
+ 10. Squamous Cell Carcinoma (photo): https://www.shutterstock.com/image-photo/2460339081
+ 11. Melanoma (banner): https://www.shutterstock.com/image-photo/2477609517
+ 12. Melanoma (photo): https://www.shutterstock.com/image-photo/2706641615
+ 13. Precancerous Lesions (banner): https://www.shutterstock.com/image-photo/2390598705
+ 14. Precancerous Lesions (photo): https://www.shutterstock.com/image-photo/2149213253
+ 15. Surgical Excisions (banner): https://www.shutterstock.com/image-photo/2487776199
+ 16. Surgical Excisions (photo): https://www.shutterstock.com/image-photo/1923147806
+ 17. Electrodesiccation & Curettage (banner): https://www.shutterstock.com/image-photo/2452825459
+ 18. Electrodesiccation & Curettage (photo): https://www.shutterstock.com/image-photo/2159318563
+ 19. Cryosurgery (banner): https://www.shutterstock.com/image-photo/556625269
+ 20. Cryosurgery (photo): https://www.shutterstock.com/image-photo/483013054
+ 21. Incision & Drainage (banner): https://www.shutterstock.com/image-photo/1916686163
+ 22. Incision & Drainage (photo): https://www.shutterstock.com/image-photo/2057569991
+ 23. Benign Growth Removal (banner): https://www.shutterstock.com/image-photo/2473927675
+ 24. Benign Growth Removal (photo): https://www.shutterstock.com/image-photo/2522098207
+ 25. Cyst & Lipoma Removal (banner): https://www.shutterstock.com/image-photo/4209757801
+ 26. Cyst & Lipoma Removal (photo): https://www.shutterstock.com/image-photo/2119260449
+ 27. Earlobe Repair (banner): https://www.shutterstock.com/image-photo/2391696797
+ 28. Earlobe Repair (photo): https://www.shutterstock.com/image-photo/2608174553
+ 29. Lipoma Removal (banner): https://www.shutterstock.com/image-photo/1946263033
+ 30. Lipoma Removal (photo): https://www.shutterstock.com/image-photo/2642734655
+ 31. Angioma Treatment (banner): https://www.shutterstock.com/image-photo/2261171323
+ 32. Angioma Treatment (photo): https://www.shutterstock.com/image-photo/2331803741
+ 33. Seborrheic Keratosis (banner): https://www.shutterstock.com/image-photo/2264866817
+ 34. Seborrheic Keratosis (photo): https://www.shutterstock.com/image-photo/2837478531
+ 35. Keloid Treatment (banner): https://www.shutterstock.com/image-photo/2664158463
+ 36. Keloid Treatment (photo): https://www.shutterstock.com/image-photo/2303677373
+ 37. Scar Treatment (banner): https://www.shutterstock.com/image-photo/2765183633
+ 38. Scar Treatment (photo): https://www.shutterstock.com/image-photo/2459689567
+ 39. Botox & Dysport (banner): https://www.shutterstock.com/image-photo/2247051899
+ 40. Botox & Dysport (photo): https://www.shutterstock.com/image-photo/2748221725
+ 41. Hyaluronic Acid Fillers (banner): https://www.shutterstock.com/image-photo/4220191263
+ 42. Hyaluronic Acid Fillers (photo): https://www.shutterstock.com/image-photo/2673765433
+ 43. Sculptra (banner): https://www.shutterstock.com/image-photo/2245421187
+ 44. Sculptra (photo): https://www.shutterstock.com/image-photo/2837717523
+ 45. M22 Stellar IPL (banner): https://www.shutterstock.com/image-photo/2705946747
+ 46. M22 Stellar IPL (photo): https://www.shutterstock.com/image-photo/2461496613
+ 47. UltraClear Laser (banner): https://www.shutterstock.com/image-photo/613503512
+ 48. UltraClear Laser (photo): https://www.shutterstock.com/image-photo/1019770882
+ 49. ResurFX (banner): https://www.shutterstock.com/image-photo/1077356012
+ 50. ResurFX (photo): https://www.shutterstock.com/image-photo/2403733973
+ 51. Q-Switched Nd:YAG Laser (banner): https://www.shutterstock.com/image-photo/2413327523
+ 52. Q-Switched Nd:YAG Laser (photo): https://www.shutterstock.com/image-photo/2405735563
+ 53. Multi-Spot Nd:YAG Laser (banner): https://www.shutterstock.com/image-photo/1544075060
+ 54. Multi-Spot Nd:YAG Laser (photo): https://www.shutterstock.com/image-photo/1229909260
+ 55. Fractional Laser Resurfacing (banner): https://www.shutterstock.com/image-photo/1245933526
+ 56. Fractional Laser Resurfacing (photo): https://www.shutterstock.com/image-photo/2592976369
+ 57. Customized Chemical Peels (banner): https://www.shutterstock.com/image-photo/525579157
+ 58. Customized Chemical Peels (photo): https://www.shutterstock.com/image-photo/2521444325
+ 59. Acne Scar Treatment (banner): https://www.shutterstock.com/image-photo/2711612695
+ 60. Acne Scar Treatment (photo): https://www.shutterstock.com/image-photo/1395941315
+ 61. Cosmetic Scar Treatment (banner): https://www.shutterstock.com/image-photo/2578666711
+ 62. Cosmetic Scar Treatment (photo): https://www.shutterstock.com/image-photo/2504558823
+ 63. Sun Spot & Sun Damage Treatment (banner): https://www.shutterstock.com/image-photo/2540270701
+ 64. Sun Spot & Sun Damage Treatment (photo): https://www.shutterstock.com/image-photo/1965580123
+ 65. Rosacea & Redness Treatment (photo): https://www.shutterstock.com/image-photo/2406377533
+ 66. Facial & Leg Vein Treatment (banner): https://www.shutterstock.com/image-photo/1923147833
+ 67. Facial & Leg Vein Treatment (photo): https://www.shutterstock.com/image-photo/2529795077
+ 68. Laser Tattoo Removal (banner): https://www.shutterstock.com/image-photo/2757751837
+ 69. Laser Tattoo Removal (photo): https://www.shutterstock.com/image-photo/2772585361
+ 70. Sebaceous Hyperplasia Removal (banner): https://www.shutterstock.com/image-photo/2838526685
+ 71. Sebaceous Hyperplasia Removal (photo): https://www.shutterstock.com/image-photo/4212419105
+ 72. Cosmetic Skin Tag Removal (banner): https://www.shutterstock.com/image-photo/1202910127
+ 73. Cosmetic Skin Tag Removal (photo): https://www.shutterstock.com/image-photo/4209757335
+ 74. Cosmetic Mole Removal (banner): https://www.shutterstock.com/image-photo/2303298725
+ 75. Cosmetic Mole Removal (photo): https://www.shutterstock.com/image-photo/2838912131
+ 76. Seborrheic Keratosis Removal (banner): https://www.shutterstock.com/image-photo/1379279480
+ 77. Seborrheic Keratosis Removal (photo): https://www.shutterstock.com/image-photo/2843663879
+ 78. Dermatosis Papulosa Nigra Removal (banner): https://www.shutterstock.com/image-photo/2837728831
+ 79. Dermatosis Papulosa Nigra Removal (photo): https://www.shutterstock.com/image-photo/2139644847
+ 80. Cosmetic Angioma Removal (banner): https://www.shutterstock.com/image-photo/1286242396
+ 81. Cosmetic Angioma Removal (photo): https://www.shutterstock.com/image-photo/2417445281
+ 82. Eczema Care (banner): https://www.shutterstock.com/image-photo/2596777985
+ 83. Eczema Care (photo): https://www.shutterstock.com/image-photo/2565525381
+ 84. Teen Acne Care (banner): https://www.shutterstock.com/image-photo/2334627803
+ 85. Teen Acne Care (photo): https://www.shutterstock.com/image-photo/625301009
+ 86. Psoriasis Care (banner): https://www.shutterstock.com/image-photo/2251746079
+ 87. Psoriasis Care (photo): https://www.shutterstock.com/image-photo/1508833127
+ 88. Rash Care (banner): https://www.shutterstock.com/image-photo/2635889883
+ 89. Rash Care (photo): https://www.shutterstock.com/image-photo/1786237583
+ 90. Insect Bite Care (banner): https://www.shutterstock.com/image-photo/2690061431
+ 91. Insect Bite Care (photo): https://www.shutterstock.com/image-photo/2673460427
+ 92. Wart Treatment (banner): https://www.shutterstock.com/image-photo/1458071096
+ 93. Wart Treatment (photo): https://www.shutterstock.com/image-photo/1195142476
+ 94. Molluscum Treatment (banner): https://www.shutterstock.com/image-photo/2080396858
+ 95. Molluscum Treatment (photo): https://www.shutterstock.com/image-photo/1195352467
+ 96. Impetigo Treatment (banner): https://www.shutterstock.com/image-photo/2689354477
+ 97. Impetigo Treatment (photo): https://www.shutterstock.com/image-photo/1898017777
+ 98. Fungal Infection Care (banner): https://www.shutterstock.com/image-photo/2755815053
+ 99. Fungal Infection Care (photo): https://www.shutterstock.com/image-photo/1662221638
+100. Alopecia Areata Care (photo): https://www.shutterstock.com/image-photo/1020668446
+101. New Rash Visits (banner): https://www.shutterstock.com/image-photo/1744383143
+102. New Rash Visits (photo): https://www.shutterstock.com/image-photo/2366901709
+103. Acne Visits (banner): https://www.shutterstock.com/image-photo/4212798585
+104. Acne Visits (photo): https://www.shutterstock.com/image-photo/4234309019
+105. Eczema Visits (banner): https://www.shutterstock.com/image-photo/1825520153
+106. Eczema Visits (photo): https://www.shutterstock.com/image-photo/4245914595
+107. Follow-Up Visits (banner): https://www.shutterstock.com/image-photo/2553346607
+108. Follow-Up Visits (photo): https://www.shutterstock.com/image-photo/4239925889

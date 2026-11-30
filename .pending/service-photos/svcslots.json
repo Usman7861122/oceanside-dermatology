@@ -1,0 +1,577 @@
+[
+[
+"/images/services/allergic-reactions/hero.webp",
+"hero",
+"Allergic Skin Reactions"
+],
+[
+"/images/services/dry-skin/two.webp",
+"two",
+"Dry Skin Treatment"
+],
+[
+"/images/services/excessive-sweating/two.webp",
+"two",
+"Excessive Sweating"
+],
+[
+"/images/services/warts/two.webp",
+"two",
+"Wart Treatment"
+],
+[
+"/images/services/skin-cancer-screenings/hero.webp",
+"hero",
+"Skin Cancer Screenings"
+],
+[
+"/images/services/moles/hero.webp",
+"hero",
+"Mole Checks & Removal"
+],
+[
+"/images/services/moles/two.webp",
+"two",
+"Mole Checks & Removal"
+],
+[
+"/images/services/surgical/basal-cell-carcinoma/hero.webp",
+"hero",
+"Basal Cell Carcinoma"
+],
+[
+"/images/services/surgical/basal-cell-carcinoma/one.webp",
+"one",
+"Basal Cell Carcinoma"
+],
+[
+"/images/services/surgical/squamous-cell-carcinoma/hero.webp",
+"hero",
+"Squamous Cell Carcinoma"
+],
+[
+"/images/services/surgical/squamous-cell-carcinoma/one.webp",
+"one",
+"Squamous Cell Carcinoma"
+],
+[
+"/images/services/surgical/melanoma/hero.webp",
+"hero",
+"Melanoma"
+],
+[
+"/images/services/surgical/melanoma/one.webp",
+"one",
+"Melanoma"
+],
+[
+"/images/services/surgical/precancerous-lesions/hero.webp",
+"hero",
+"Precancerous Lesions"
+],
+[
+"/images/services/surgical/precancerous-lesions/one.webp",
+"one",
+"Precancerous Lesions"
+],
+[
+"/images/services/surgical/excisions/hero.webp",
+"hero",
+"Surgical Excisions"
+],
+[
+"/images/services/surgical/excisions/one.webp",
+"one",
+"Surgical Excisions"
+],
+[
+"/images/services/surgical/electrodesiccation-and-curettage/hero.webp",
+"hero",
+"Electrodesiccation & Curettage"
+],
+[
+"/images/services/surgical/electrodesiccation-and-curettage/one.webp",
+"one",
+"Electrodesiccation & Curettage"
+],
+[
+"/images/services/surgical/cryosurgery/hero.webp",
+"hero",
+"Cryosurgery"
+],
+[
+"/images/services/surgical/cryosurgery/one.webp",
+"one",
+"Cryosurgery"
+],
+[
+"/images/services/surgical/incision-and-drainage/hero.webp",
+"hero",
+"Incision & Drainage"
+],
+[
+"/images/services/surgical/incision-and-drainage/one.webp",
+"one",
+"Incision & Drainage"
+],
+[
+"/images/services/surgical/benign-growth-removal/hero.webp",
+"hero",
+"Benign Growth Removal"
+],
+[
+"/images/services/surgical/benign-growth-removal/one.webp",
+"one",
+"Benign Growth Removal"
+],
+[
+"/images/services/surgical/cyst-and-lipoma-removal/hero.webp",
+"hero",
+"Cyst & Lipoma Removal"
+],
+[
+"/images/services/surgical/cyst-and-lipoma-removal/one.webp",
+"one",
+"Cyst & Lipoma Removal"
+],
+[
+"/images/services/surgical/earlobe-repair/hero.webp",
+"hero",
+"Earlobe Repair"
+],
+[
+"/images/services/surgical/earlobe-repair/one.webp",
+"one",
+"Earlobe Repair"
+],
+[
+"/images/services/lipoma/hero.webp",
+"hero",
+"Lipoma Removal"
+],
+[
+"/images/services/lipoma/one.webp",
+"one",
+"Lipoma Removal"
+],
+[
+"/images/services/angiomas/hero.webp",
+"hero",
+"Angioma Treatment"
+],
+[
+"/images/services/angiomas/one.webp",
+"one",
+"Angioma Treatment"
+],
+[
+"/images/services/seborrheic-keratoses/hero.webp",
+"hero",
+"Seborrheic Keratosis"
+],
+[
+"/images/services/seborrheic-keratoses/one.webp",
+"one",
+"Seborrheic Keratosis"
+],
+[
+"/images/services/keloids/hero.webp",
+"hero",
+"Keloid Treatment"
+],
+[
+"/images/services/keloids/one.webp",
+"one",
+"Keloid Treatment"
+],
+[
+"/images/services/scars/hero.webp",
+"hero",
+"Scar Treatment"
+],
+[
+"/images/services/scars/one.webp",
+"one",
+"Scar Treatment"
+],
+[
+"/images/services/cosmetic/botox-and-dysport/hero.webp",
+"hero",
+"Botox & Dysport"
+],
+[
+"/images/services/cosmetic/botox-and-dysport/one.webp",
+"one",
+"Botox & Dysport"
+],
+[
+"/images/services/cosmetic/hyaluronic-acid-fillers/hero.webp",
+"hero",
+"Hyaluronic Acid Fillers"
+],
+[
+"/images/services/cosmetic/hyaluronic-acid-fillers/one.webp",
+"one",
+"Hyaluronic Acid Fillers"
+],
+[
+"/images/services/cosmetic/sculptra/hero.webp",
+"hero",
+"Sculptra"
+],
+[
+"/images/services/cosmetic/sculptra/one.webp",
+"one",
+"Sculptra"
+],
+[
+"/images/services/cosmetic/m22-stellar-ipl/hero.webp",
+"hero",
+"M22 Stellar IPL"
+],
+[
+"/images/services/cosmetic/m22-stellar-ipl/one.webp",
+"one",
+"M22 Stellar IPL"
+],
+[
+"/images/services/cosmetic/ultraclear-laser/hero.webp",
+"hero",
+"UltraClear Laser"
+],
+[
+"/images/services/cosmetic/ultraclear-laser/one.webp",
+"one",
+"UltraClear Laser"
+],
+[
+"/images/services/cosmetic/resurfx/hero.webp",
+"hero",
+"ResurFX"
+],
+[
+"/images/services/cosmetic/resurfx/one.webp",
+"one",
+"ResurFX"
+],
+[
+"/images/services/cosmetic/q-switched-nd-yag/hero.webp",
+"hero",
+"Q-Switched Nd:YAG Laser"
+],
+[
+"/images/services/cosmetic/q-switched-nd-yag/one.webp",
+"one",
+"Q-Switched Nd:YAG Laser"
+],
+[
+"/images/services/cosmetic/multi-spot-nd-yag/hero.webp",
+"hero",
+"Multi-Spot Nd:YAG Laser"
+],
+[
+"/images/services/cosmetic/multi-spot-nd-yag/one.webp",
+"one",
+"Multi-Spot Nd:YAG Laser"
+],
+[
+"/images/services/cosmetic/fractional-laser-resurfacing/hero.webp",
+"hero",
+"Fractional Laser Resurfacing"
+],
+[
+"/images/services/cosmetic/fractional-laser-resurfacing/one.webp",
+"one",
+"Fractional Laser Resurfacing"
+],
+[
+"/images/services/cosmetic/medical-grade-microneedling/hero.webp",
+"hero",
+"Medical-Grade Microneedling"
+],
+[
+"/images/services/cosmetic/medical-grade-microneedling/one.webp",
+"one",
+"Medical-Grade Microneedling"
+],
+[
+"/images/services/cosmetic/chemical-peels/hero.webp",
+"hero",
+"Customized Chemical Peels"
+],
+[
+"/images/services/cosmetic/chemical-peels/one.webp",
+"one",
+"Customized Chemical Peels"
+],
+[
+"/images/services/cosmetic/acne-scar-treatment/hero.webp",
+"hero",
+"Acne Scar Treatment"
+],
+[
+"/images/services/cosmetic/acne-scar-treatment/one.webp",
+"one",
+"Acne Scar Treatment"
+],
+[
+"/images/services/cosmetic/scar-treatment/hero.webp",
+"hero",
+"Cosmetic Scar Treatment"
+],
+[
+"/images/services/cosmetic/scar-treatment/one.webp",
+"one",
+"Cosmetic Scar Treatment"
+],
+[
+"/images/services/cosmetic/sun-spots-and-sun-damage/hero.webp",
+"hero",
+"Sun Spot & Sun Damage Treatment"
+],
+[
+"/images/services/cosmetic/sun-spots-and-sun-damage/one.webp",
+"one",
+"Sun Spot & Sun Damage Treatment"
+],
+[
+"/images/services/cosmetic/rosacea-and-redness/hero.webp",
+"hero",
+"Rosacea & Redness Treatment"
+],
+[
+"/images/services/cosmetic/rosacea-and-redness/one.webp",
+"one",
+"Rosacea & Redness Treatment"
+],
+[
+"/images/services/cosmetic/facial-and-leg-veins/hero.webp",
+"hero",
+"Facial & Leg Vein Treatment"
+],
+[
+"/images/services/cosmetic/facial-and-leg-veins/one.webp",
+"one",
+"Facial & Leg Vein Treatment"
+],
+[
+"/images/services/cosmetic/tattoo-removal/hero.webp",
+"hero",
+"Laser Tattoo Removal"
+],
+[
+"/images/services/cosmetic/tattoo-removal/one.webp",
+"one",
+"Laser Tattoo Removal"
+],
+[
+"/images/services/cosmetic/sebaceous-hyperplasia/hero.webp",
+"hero",
+"Sebaceous Hyperplasia Removal"
+],
+[
+"/images/services/cosmetic/sebaceous-hyperplasia/one.webp",
+"one",
+"Sebaceous Hyperplasia Removal"
+],
+[
+"/images/services/cosmetic/skin-tags/hero.webp",
+"hero",
+"Cosmetic Skin Tag Removal"
+],
+[
+"/images/services/cosmetic/skin-tags/one.webp",
+"one",
+"Cosmetic Skin Tag Removal"
+],
+[
+"/images/services/cosmetic/moles/hero.webp",
+"hero",
+"Cosmetic Mole Removal"
+],
+[
+"/images/services/cosmetic/moles/one.webp",
+"one",
+"Cosmetic Mole Removal"
+],
+[
+"/images/services/cosmetic/seborrheic-keratoses/hero.webp",
+"hero",
+"Seborrheic Keratosis Removal"
+],
+[
+"/images/services/cosmetic/seborrheic-keratoses/one.webp",
+"one",
+"Seborrheic Keratosis Removal"
+],
+[
+"/images/services/cosmetic/dermatosis-papulosa-nigra/hero.webp",
+"hero",
+"Dermatosis Papulosa Nigra Removal"
+],
+[
+"/images/services/cosmetic/dermatosis-papulosa-nigra/one.webp",
+"one",
+"Dermatosis Papulosa Nigra Removal"
+],
+[
+"/images/services/cosmetic/angiomas/hero.webp",
+"hero",
+"Cosmetic Angioma Removal"
+],
+[
+"/images/services/cosmetic/angiomas/one.webp",
+"one",
+"Cosmetic Angioma Removal"
+],
+[
+"/images/services/cosmetic/prp-for-hair-loss/hero.webp",
+"hero",
+"PRP for Hair Loss"
+],
+[
+"/images/services/cosmetic/prp-for-hair-loss/one.webp",
+"one",
+"PRP for Hair Loss"
+],
+[
+"/images/services/pediatric/atopic-dermatitis-and-eczema/hero.webp",
+"hero",
+"Eczema Care"
+],
+[
+"/images/services/pediatric/atopic-dermatitis-and-eczema/one.webp",
+"one",
+"Eczema Care"
+],
+[
+"/images/services/pediatric/acne/hero.webp",
+"hero",
+"Teen Acne Care"
+],
+[
+"/images/services/pediatric/acne/one.webp",
+"one",
+"Teen Acne Care"
+],
+[
+"/images/services/pediatric/psoriasis/hero.webp",
+"hero",
+"Psoriasis Care"
+],
+[
+"/images/services/pediatric/psoriasis/one.webp",
+"one",
+"Psoriasis Care"
+],
+[
+"/images/services/pediatric/rashes/hero.webp",
+"hero",
+"Rash Care"
+],
+[
+"/images/services/pediatric/rashes/one.webp",
+"one",
+"Rash Care"
+],
+[
+"/images/services/pediatric/insect-bites/hero.webp",
+"hero",
+"Insect Bite Care"
+],
+[
+"/images/services/pediatric/insect-bites/one.webp",
+"one",
+"Insect Bite Care"
+],
+[
+"/images/services/pediatric/warts/hero.webp",
+"hero",
+"Wart Treatment"
+],
+[
+"/images/services/pediatric/warts/one.webp",
+"one",
+"Wart Treatment"
+],
+[
+"/images/services/pediatric/molluscum/hero.webp",
+"hero",
+"Molluscum Treatment"
+],
+[
+"/images/services/pediatric/molluscum/one.webp",
+"one",
+"Molluscum Treatment"
+],
+[
+"/images/services/pediatric/impetigo-and-bacterial-infections/hero.webp",
+"hero",
+"Impetigo Treatment"
+],
+[
+"/images/services/pediatric/impetigo-and-bacterial-infections/one.webp",
+"one",
+"Impetigo Treatment"
+],
+[
+"/images/services/pediatric/fungal-infections/hero.webp",
+"hero",
+"Fungal Infection Care"
+],
+[
+"/images/services/pediatric/fungal-infections/one.webp",
+"one",
+"Fungal Infection Care"
+],
+[
+"/images/services/pediatric/alopecia-areata/hero.webp",
+"hero",
+"Alopecia Areata Care"
+],
+[
+"/images/services/pediatric/alopecia-areata/one.webp",
+"one",
+"Alopecia Areata Care"
+],
+[
+"/images/services/tele/new-rashes/hero.webp",
+"hero",
+"New Rash Visits"
+],
+[
+"/images/services/tele/new-rashes/one.webp",
+"one",
+"New Rash Visits"
+],
+[
+"/images/services/tele/acne/hero.webp",
+"hero",
+"Acne Visits"
+],
+[
+"/images/services/tele/acne/one.webp",
+"one",
+"Acne Visits"
+],
+[
+"/images/services/tele/eczema/hero.webp",
+"hero",
+"Eczema Visits"
+],
+[
+"/images/services/tele/eczema/one.webp",
+"one",
+"Eczema Visits"
+],
+[
+"/images/services/tele/follow-up-care/hero.webp",
+"hero",
+"Follow-Up Visits"
+],
+[
+"/images/services/tele/follow-up-care/one.webp",
+"one",
+"Follow-Up Visits"
+]
+]
