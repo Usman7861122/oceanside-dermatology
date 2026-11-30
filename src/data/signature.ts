@@ -18,7 +18,7 @@ export const signatureSlides: TreatmentSlide[] = [
     description:
       "Restylane and RHA fillers restore lost volume and smooth deeper lines, with natural contours planned around your features.",
     image: "/images/signature/fillers.webp",
-    alt: "Hyaluronic serum bottles with rose petals on a soft pink surface, seen from above",
+    alt: "Lip filler treatment with a fine needle",
     color: "#F4E7E6",
     decor: "/images/signature/t-serum-drop.webp",
   },
