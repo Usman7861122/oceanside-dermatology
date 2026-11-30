@@ -8,7 +8,7 @@ export const signatureSlides: TreatmentSlide[] = [
     description:
       "Soften frown lines and crow’s feet with precise, conservative dosing, so you look rested, refreshed and still like yourself.",
     image: "/images/signature/botox.webp",
-    alt: "A jar of soft pink cream, seen from above",
+    alt: "Woman smiling during a Botox treatment",
     color: "#F3E4DF",
     decor: "/images/signature/t-dropper.webp",
   },
