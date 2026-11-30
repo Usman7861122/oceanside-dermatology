@@ -9,23 +9,23 @@ const pillars = [
 ---
 <section
   id="mission"
-  class="parallax-window relative isolate flex min-h-[100svh] flex-col justify-center bg-ink py-28 text-white sm:py-36"
+  class="parallax-window relative isolate flex min-h-[100svh] flex-col justify-center bg-marble py-28 text-ink sm:py-36"
   style="background-image: url('/images/practice/team-chat-wide.webp'); background-position: center 40%;"
 >
   <!-- Dark tint: even wash plus a deeper pool behind the centered text -->
-  <div class="absolute inset-0 -z-10 bg-[rgb(10_22_27/0.62)]"></div>
-  <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_60%_55%_at_50%_50%,rgb(10_22_27/0.45)_0%,transparent_75%)]"></div>
-  <div class="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-gradient-to-t from-[rgb(10_22_27/0.7)] to-transparent"></div>
+  <!-- Bright: a light veil over the photo so dark text reads -->
+  <div class="absolute inset-0 -z-10 bg-[rgb(250_248_245/0.78)]"></div>
+  <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_60%_55%_at_50%_50%,rgb(255_255_255/0.6)_0%,transparent_75%)]"></div>
   <div class="mx-auto max-w-5xl px-5 text-center sm:px-8">
-    <p class="eyebrow justify-center !text-gold-soft" data-reveal><span class="rule-gold"></span>Our Mission<span class="rule-gold"></span></p>
+    <p class="eyebrow justify-center !text-gold" data-reveal><span class="rule-gold"></span>Our Mission<span class="rule-gold"></span></p>
     <blockquote class="mt-10" data-reveal style="--reveal-delay:120ms">
-      <p class="font-display text-[2rem] font-light leading-[1.2] text-white sm:text-5xl lg:text-[3.4rem]">
+      <p class="font-display text-[2rem] font-light leading-[1.2] text-ink sm:text-5xl lg:text-[3.4rem]">
         “To deliver exceptional, personalized dermatologic care with{" "}
-        <em class="text-gold-soft">warmth, integrity</em> and clinical excellence, treating every patient as
+        <em class="text-gold">warmth, integrity</em> and clinical excellence, treating every patient as
         we would our own family.”
       </p>
     </blockquote>
-    <p class="mx-auto mt-10 max-w-2xl text-white/70" data-reveal style="--reveal-delay:220ms">
+    <p class="mx-auto mt-10 max-w-2xl text-body" data-reveal style="--reveal-delay:220ms">
       Expert, evidence-based care for the full range of skin, hair and nail conditions, for patients of all
       ages and all skin types, in one convenient, welcoming setting.
     </p>
@@ -35,14 +35,14 @@ const pillars = [
     <div class="grid gap-4 sm:grid-cols-3">
       {pillars.map((p, i) => (
         <div data-reveal style={`--reveal-delay:${120 * i}ms`}>
-          <div class="pillar group relative h-full overflow-hidden rounded-[var(--radius-photo)] border border-white/10 bg-[rgb(10_22_27/0.45)] px-8 py-10 text-center backdrop-blur-md">
+          <div class="pillar group relative h-full overflow-hidden rounded-[var(--radius-photo)] border border-white bg-white/80 shadow-[0_30px_60px_-40px_rgb(15_34_41/0.35)] px-8 py-10 text-center backdrop-blur-md">
             <!-- Gold line draws in from the center on hover -->
             <span class="absolute left-1/2 top-0 h-px w-0 -translate-x-1/2 bg-gold transition-all duration-700 [transition-timing-function:var(--ease-tide)] group-hover:w-full" aria-hidden="true"></span>
             <!-- Soft gold glow rising from the bottom -->
             <span class="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-[radial-gradient(ellipse_70%_60%_at_50%_100%,rgb(236_143_46/0.18),transparent_70%)] opacity-0 transition-opacity duration-700 group-hover:opacity-100" aria-hidden="true"></span>
             <span class="relative mx-auto block h-px w-8 bg-gold/60 transition-all duration-700 [transition-timing-function:var(--ease-tide)] group-hover:w-14 group-hover:bg-gold" aria-hidden="true"></span>
-            <h3 class="relative mt-6 text-2xl !text-white transition-colors duration-500 group-hover:!text-gold">{p.title}</h3>
-            <p class="relative mt-3 text-[0.95rem] text-white/65 transition-colors duration-500 group-hover:text-white/90">{p.text}</p>
+            <h3 class="relative mt-6 text-2xl !text-ink transition-colors duration-500 group-hover:!text-gold">{p.title}</h3>
+            <p class="relative mt-3 text-[0.95rem] text-body transition-colors duration-500 group-hover:text-ink">{p.text}</p>
           </div>
         </div>
       ))}

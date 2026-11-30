@@ -6,8 +6,8 @@ import MobileBar from "../components/MobileBar.astro";
 import CookieBanner from "../components/CookieBanner.astro";
 import { site, nav } from "../data/site";
 
-interface Props { title?: string; description?: string; image?: string; noindex?: boolean }
-const { title = site.title, description = site.description, image = "/video/hero-poster.jpg", noindex = false } = Astro.props;
+interface Props { title?: string; description?: string; image?: string; noindex?: boolean; bright?: boolean }
+const { title = site.title, description = site.description, image = "/video/hero-poster.jpg", noindex = false, bright = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, "https://www.oceansidederm.com").toString();
 
 const schema = {
@@ -52,7 +52,7 @@ const schema = {
     <link rel="preload" as="image" href="/video/hero-poster.jpg" />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </head>
-  <body>
+  <body class={bright ? "theme-bright" : undefined}>
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
     <Header client:load nav={nav} phone={site.phone} phoneHref={site.phoneHref} appointmentHref={site.appointmentHref} />
     <main id="main"><slot /></main>

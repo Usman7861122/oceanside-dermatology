@@ -6,7 +6,7 @@ import RotatingWords from "../../islands/RotatingWords";
 import AppointmentButton from "../AppointmentButton.astro";
 import { heroWords } from "../../data/site";
 ---
-<section id="hero" class="relative isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-ink text-white">
+<section id="hero" class="relative isolate flex h-[100svh] min-h-[560px] items-center justify-center overflow-hidden bg-marble text-ink">
   <video
     class="absolute inset-0 -z-20 h-full w-full object-cover"
     autoplay
@@ -19,17 +19,16 @@ import { heroWords } from "../../data/site";
   >
     <source src="/video/hero.mp4" type="video/mp4" />
   </video>
-  <!-- Even, soft wash so the centered text reads anywhere on the frame -->
-  <div class="absolute inset-0 -z-10 bg-[rgb(15_34_41/0.42)]"></div>
-  <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgb(15_34_41/0.35)_0%,transparent_65%)]"></div>
+  <!-- No dark shade: a soft white glow behind the words keeps them readable on the bright video -->
+  <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_48%_42%_at_50%_52%,rgb(255_255_255/0.82)_0%,rgb(255_255_255/0.55)_45%,transparent_78%)]"></div>
 
   <div class="mx-auto w-full max-w-4xl px-5 text-center">
-    <p class="text-[0.8rem] font-light tracking-[3px] uppercase text-white [text-wrap:balance] sm:text-[0.875rem]" data-reveal>
+    <p class="text-[0.8rem] font-light tracking-[3px] uppercase text-ink [text-wrap:balance] sm:text-[0.875rem]" data-reveal>
       Medical · Surgical · Cosmetic · Pediatric
     </p>
 
     <p
-      class="mt-6 font-display text-[2.4rem] leading-[1.18] text-white sm:text-[3rem] lg:text-[3.6rem]"
+      class="mt-6 font-display text-[2.4rem] leading-[1.18] text-ink sm:text-[3rem] lg:text-[3.6rem]"
       data-reveal
       style="--reveal-delay:120ms"
     >
@@ -38,7 +37,7 @@ import { heroWords } from "../../data/site";
     </p>
 
     <h1
-      class="mx-auto mt-6 max-w-2xl font-sans text-[0.85rem] font-light leading-[1.6] tracking-[3px] uppercase !text-white sm:text-base"
+      class="mx-auto mt-6 max-w-2xl font-sans text-[0.85rem] font-light leading-[1.6] tracking-[3px] uppercase !text-ink sm:text-base"
       data-reveal
       style="--reveal-delay:220ms"
     >
@@ -46,7 +45,7 @@ import { heroWords } from "../../data/site";
     </h1>
 
     <div class="mt-9 flex justify-center" data-reveal style="--reveal-delay:320ms">
-      <AppointmentButton glass />
+      <AppointmentButton />
     </div>
   </div>
 </section>

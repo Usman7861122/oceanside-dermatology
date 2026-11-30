@@ -329,3 +329,23 @@
 .today-tag::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
 .today-tag.hidden { display: none; }
 .today-tag--dark { color: var(--color-gold-soft); border-color: rgb(236 143 46 / 0.4); }
+
+/* ------------------------------------------------------------------
+   Bright theme (Home 2): light header bar and light footer.
+   Turned on with <BaseLayout bright>. The services mega menu and the
+   mobile menu stay as they are.
+------------------------------------------------------------------- */
+.theme-bright header.fixed { background-color: rgb(255 255 255 / 0.9) !important; border-color: rgb(15 34 41 / 0.08) !important; color: var(--color-ink); }
+.theme-bright header.fixed > div:first-child [class*="text-white"] { color: var(--color-ink) !important; }
+.theme-bright header.fixed > div:first-child [class*="bg-white"] { background-color: var(--color-ink) !important; }
+.theme-bright header.fixed img[src$="logo-wordmark-white.webp"] { content: url("/images/logo-wordmark.webp"); }
+.theme-bright header.fixed .btn-appt--glass,
+.theme-bright footer .btn-appt--glass { background: var(--color-ink); }
+.theme-bright footer { background: #f6f3ef; color: var(--color-body); border-top: 1px solid rgb(15 34 41 / 0.08); }
+.theme-bright footer [class*="text-white"] { color: var(--color-body) !important; }
+.theme-bright footer p.font-display, .theme-bright footer a:hover { color: var(--color-ink) !important; }
+.theme-bright footer [class*="border-white"] { border-color: rgb(15 34 41 / 0.1) !important; }
+.theme-bright footer .btn-line { color: var(--color-ink) !important; }
+.theme-bright footer img[src$="logo-wordmark-white.webp"] { content: url("/images/logo-wordmark.webp"); }
+.theme-bright footer [class*="text-gold-soft"] { color: var(--color-gold) !important; }
+.theme-bright div.fixed.bottom-0.bg-ink { background: #fff; color: var(--color-ink); border-top: 1px solid rgb(15 34 41 / 0.1); box-shadow: 0 -10px 30px -20px rgb(15 34 41 / 0.35); }
