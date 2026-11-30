@@ -28,7 +28,7 @@ export const signatureSlides: TreatmentSlide[] = [
     description:
       "M22 IPL, UltraClear and ResurFX treat sun damage, redness, pigment and texture, including options safe for skin of color.",
     image: "/images/signature/laser.webp",
-    alt: "Facial roller and white carnations on a soft pink surface, seen from above",
+    alt: "Laser handpiece gliding over a patient's leg during treatment",
     color: "#EEE6D8",
     decor: "/images/signature/t-jade.webp",
   },
