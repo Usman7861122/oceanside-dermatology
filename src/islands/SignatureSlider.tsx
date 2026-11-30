@@ -65,7 +65,7 @@ const CSS = `
 .sig-title{margin:calc(var(--u) * .9) 0 0;font-family:var(--font-display);font-size:max(30px,calc(var(--u) * 3.6));font-weight:400;line-height:1.08;color:var(--color-ink)}
 .sig-desc{margin:calc(var(--u) * 1) auto 0;max-width:34em;font-size:max(14px,calc(var(--u) * 1.02));line-height:1.65;color:var(--color-body)}
 .sig-cta{margin-top:calc(var(--u) * 1.8);display:flex;justify-content:center}
-.sig-wheel{position:absolute;left:50%;top:calc(100% + var(--u) * 5);width:0;height:0}
+.sig-wheel{position:absolute;left:50%;top:calc(100% + var(--u) * 2.2);width:0;height:0}
 .sig-ring{position:absolute;left:calc(var(--u) * -42);top:calc(var(--u) * -42);width:calc(var(--u) * 84);height:calc(var(--u) * 84);overflow:visible}
 .sig-ring{user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 .sig-ring text{fill:var(--color-ink);font-family:var(--font-sans);font-size:3.3px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;outline:none;transition:fill .3s}
@@ -74,7 +74,7 @@ const CSS = `
 .sig-ring text:focus-visible{fill:var(--color-gold) !important;paint-order:stroke;stroke:rgb(236 143 46/.25);stroke-width:1.6px}
 .sig-root *::selection{background:transparent}
 .sig-dot{transform-box:view-box;transform-origin:0 0}
-.sig-photo{position:absolute;left:calc(var(--u) * -30);top:calc(var(--u) * -30);width:calc(var(--u) * 60);height:calc(var(--u) * 60);border-radius:50%;
+.sig-photo{position:absolute;left:calc(var(--u) * -33);top:calc(var(--u) * -33);width:calc(var(--u) * 66);height:calc(var(--u) * 66);border-radius:50%;
   box-shadow:0 calc(var(--u) * -.8) calc(var(--u) * 4) rgb(15 34 41/.22),0 0 0 calc(var(--u) * .5) rgb(255 255 255/.7);will-change:transform}
 .sig-photo>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;border-radius:50%;object-fit:cover}
 .sig-decor{position:absolute;top:calc(var(--u) * -2 + 70px);width:calc(var(--u) * 22);height:calc(var(--u) * 22);max-width:none;object-fit:contain;pointer-events:none;will-change:opacity,transform;filter:drop-shadow(0 6px 10px rgb(15 34 41/.06))}
