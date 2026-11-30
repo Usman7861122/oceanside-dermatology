@@ -48,7 +48,7 @@ export const signatureSlides: TreatmentSlide[] = [
     description:
       "A thorough head-to-toe skin exam by a board-certified dermatologist. Early detection truly saves lives.",
     image: "/images/signature/skin-checks.webp",
-    alt: "Sunscreen tube with pink flowers on marble, seen from above",
+    alt: "Dermatologist checking a woman's facial skin with a dermatoscope",
     color: "#F5F1E8",
     decor: "/images/signature/t-sunscreen.webp",
   },
