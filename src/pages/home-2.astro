@@ -1,0 +1,27 @@
+---
+// Home page, version 2: a working copy for design tweaks. Uses its own components in components/home2,
+// so changes here do not touch the live home page. Not indexed and left out of the sitemap.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/home2/Hero.astro";
+import Welcome from "../components/home2/Welcome.astro";
+import WhyUs from "../components/home2/WhyUs.astro";
+import Mission from "../components/home2/Mission.astro";
+import Services from "../components/home2/Services.astro";
+import SignatureTreatments from "../components/home2/SignatureTreatments.astro";
+import TestimonialsSection from "../components/home2/TestimonialsSection.astro";
+import Gallery from "../components/home2/Gallery.astro";
+import ParallaxBand from "../components/home2/ParallaxBand.astro";
+import Contact from "../components/home2/Contact.astro";
+---
+<BaseLayout noindex>
+  <Hero />
+  <Welcome />
+  <WhyUs />
+  <Mission />
+  <Services />
+  <SignatureTreatments />
+  <TestimonialsSection />
+  <Gallery />
+  <ParallaxBand />
+  <Contact />
+</BaseLayout>

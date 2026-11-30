@@ -8,7 +8,7 @@ import tailwindcss from '@tailwindcss/vite';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://www.oceansidederm.com',
-  integrations: [react(), sitemap()],
+  integrations: [react(), sitemap({ filter: (page) => !page.includes('/home-2') })],
   // Keep the old site's doctor page address working.
   redirects: {
     '/meet-our-doctor': '/dr-sophia-sandhu',
