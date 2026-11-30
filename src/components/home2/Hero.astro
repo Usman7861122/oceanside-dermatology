@@ -19,7 +19,8 @@ import { heroWords } from "../../data/site";
   >
     <source src="/video/hero.mp4" type="video/mp4" />
   </video>
-  <!-- No overlay on the video. The text carries its own soft light halo so it stays readable. -->
+  <!-- Very soft light fade only behind the text at the bottom; the sign above stays fully clear -->
+  <div class="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[58%] bg-[radial-gradient(ellipse_62%_75%_at_50%_100%,rgb(255_255_255/0.62)_0%,rgb(255_255_255/0.35)_45%,transparent_80%)]"></div>
 
   <div class="hero-text mx-auto w-full max-w-4xl px-5 text-center">
     <p class="text-[0.8rem] font-light tracking-[3px] uppercase text-ink [text-wrap:balance] sm:text-[0.875rem]" data-reveal>
@@ -51,6 +52,6 @@ import { heroWords } from "../../data/site";
 
 <style>
   .hero-text :global(p), .hero-text :global(h1), .hero-text :global(p span) {
-    text-shadow: 0 0 14px rgb(255 255 255 / 0.95), 0 0 28px rgb(255 255 255 / 0.7);
+    text-shadow: 0 0 12px rgb(255 255 255 / 0.7);
   }
 </style>
