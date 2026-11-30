@@ -1,11 +1,40 @@
 ---
-// Six service cards. At rest: square photo, a short gold line, the category and title at the bottom.
-// On hover (or keyboard focus, or a tap on phones) a deep ink tint fills the card, the title rises
-// to the middle, and a description, key treatments and a Learn More button ease in.
+// Services, Home 2 version: heading, three full-width pillars (Medical, Surgical, Cosmetic), then a link bar.
 import { services } from "../../data/services";
 import AppointmentButton from "../AppointmentButton.astro";
+
+// Home 2: three main categories as full-width pillars (replaces the six flip cards).
+const pillars = [
+  {
+    title: "Medical",
+    line: "Acne, eczema, psoriasis and more",
+    href: "/medical-dermatology",
+    image: "/images/home2/pillar-medical.webp",
+    alt: "Dermatologist checking a woman's facial skin with a dermatoscope",
+    // shield with a medical cross
+    icon: '<path d="M24 5 9 10v12c0 10 6.5 17 15 21 8.5-4 15-11 15-21V10L24 5z"/><path d="M24 17v12M18 23h12"/>',
+  },
+  {
+    title: "Surgical",
+    line: "Skin cancer care and removals",
+    href: "/surgical-dermatology",
+    image: "/images/home2/pillar-surgical.webp",
+    alt: "Clinician examining a patient's arm with a dermatoscope",
+    // dermatoscope / magnifier over skin
+    icon: '<circle cx="20" cy="20" r="11"/><path d="M28 28l12 12"/><circle cx="20" cy="20" r="3.5"/><path d="M6 42c6-3 12-3 18 0s12 3 18 0"/>',
+  },
+  {
+    title: "Cosmetic",
+    line: "Injectables, lasers and rejuvenation",
+    href: "/cosmetic-dermatology",
+    image: "/images/home2/pillar-cosmetic.webp",
+    alt: "Woman with smooth, glowing skin touching her cheeks",
+    // face with sparkle
+    icon: '<path d="M24 7c-7 0-12 5.5-12 13.5 0 7 3 13 8 16.5 1.2.8 2.6 1.2 4 1.2s2.8-.4 4-1.2c5-3.5 8-9.5 8-16.5C36 12.5 31 7 24 7z"/><path d="M19 22.5c.8.6 1.7.9 2.6.9M26.4 23.4c.9 0 1.8-.3 2.6-.9M21 30c1.8 1.3 4.2 1.3 6 0"/><path d="M40 6v5M37.5 8.5h5M7 30v4M5 32h4"/>',
+  },
+];
 ---
-<section id="services" class="services-marble relative py-24 sm:py-32">
+<section id="services" class="services-marble relative pt-24 pb-24 sm:pt-32 sm:pb-32">
   <div class="mx-auto max-w-7xl px-5 sm:px-8">
     <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
       <div class="max-w-2xl">
@@ -16,45 +45,30 @@ import AppointmentButton from "../AppointmentButton.astro";
       </div>
       <p class="max-w-md text-body" data-reveal style="--reveal-delay:200ms">
         From a first skin check to advanced laser care, every treatment is planned and performed by
-        Dr. Sandhu. Hover over or tap a card to learn more.
+        Dr. Sandhu. Choose an area to explore.
       </p>
     </div>
 
-    <ul class="mt-16 grid gap-6 md:grid-cols-2 lg:gap-8 xl:grid-cols-3">
-      {services.map((s, i) => (
-        <li data-reveal style={`--reveal-delay:${(i % 3) * 120}ms`}>
-          <article class="svc-card group relative aspect-square overflow-hidden rounded-[var(--radius-photo)] bg-marble" data-svc tabindex="0" aria-label={s.title}>
-            <img src={s.image} alt={s.alt} width="1000" height="1000" loading="lazy" class="svc-img absolute inset-0 h-full w-full object-cover" />
-            <!-- Resting fade: soft white at the bottom only, so the photo stays bright -->
-            <div class="svc-shade absolute inset-0 bg-gradient-to-t from-white/95 via-white/40 to-transparent"></div>
-            <!-- Hover tint: soft white with a gold glow rising from below -->
-            <div class="svc-tint absolute inset-0"></div>
+  </div>
 
-            <div class="absolute inset-0 flex flex-col items-center justify-end px-7 pb-8 text-center text-ink sm:px-9">
-              <div class="svc-body flex w-full flex-col items-center">
-                <span class="svc-rule block h-px bg-gold-soft"></span>
-                <p class="mt-4 text-[0.66rem] font-normal tracking-[0.3em] uppercase text-gold">{s.kind}</p>
-                <h3 class="mt-2 text-[1.85rem] leading-tight !text-ink">{s.title}</h3>
+  <!-- Three pillars, edge to edge: photo, line icon and the category name -->
+  <ul class="pillars mt-16 grid list-none grid-cols-1 gap-px bg-white p-0 md:grid-cols-3" data-reveal>
+    {pillars.map((p) => (
+      <li>
+        <a href={p.href} class="pillar group relative block aspect-[4/5] overflow-hidden md:aspect-[11/13]" aria-label={`${p.title}: ${p.line}`}>
+          <img src={p.image} alt={p.alt} width="1100" height="1250" loading="lazy" class="pillar-img absolute inset-0 h-full w-full object-cover" />
+          <span class="pillar-fade absolute inset-0" aria-hidden="true"></span>
+          <span class="absolute inset-x-0 bottom-0 flex flex-col items-center px-6 pb-10 text-center sm:pb-12">
+            <svg class="pillar-icon h-14 w-14 text-gold" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={p.icon} />
+            <span class="mt-4 font-display text-[1.9rem] tracking-[0.14em] uppercase text-ink sm:text-[2.2rem]">{p.title}</span>
+            <span class="pillar-more mt-3 flex items-center gap-2 text-[0.72rem] font-medium tracking-[0.22em] uppercase text-ink/80">{p.line} <span class="text-gold" aria-hidden="true">→</span></span>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
 
-                <!-- Revealed on hover: grows from 0 height so the title rises smoothly -->
-                <div class="svc-more grid w-full">
-                  <div class="overflow-hidden">
-                    <div class="svc-more-inner flex flex-col items-center pt-4">
-                      <p class="max-w-[19rem] text-[0.95rem] leading-relaxed text-body">{s.summary}</p>
-                      <p class="mt-4 text-[0.72rem] tracking-[0.16em] uppercase text-gold md:max-lg:hidden">
-                        {s.treatments.slice(0, 2).join("  ·  ")}
-                      </p>
-                      <a href={s.href} class="btn-line mt-6 text-ink">Learn More</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-        </li>
-      ))}
-    </ul>
-
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
     <div class="mt-16 flex flex-col items-center gap-6 rounded-[var(--radius-photo)] border border-line bg-white px-8 py-10 text-center lg:flex-row lg:justify-between lg:text-left" data-reveal>
       <div>
         <h3 class="text-3xl">Looking for something else?</h3>
@@ -69,6 +83,16 @@ import AppointmentButton from "../AppointmentButton.astro";
 </section>
 
 <style>
+  .pillar-img { transition: transform 1.4s var(--ease-tide), filter 0.8s var(--ease-tide); filter: saturate(0.85); }
+  .pillar:hover .pillar-img, .pillar:focus-visible .pillar-img { transform: scale(1.05); filter: saturate(1); }
+  .pillar-fade { background: linear-gradient(to top, rgb(255 255 255 / 0.95) 0%, rgb(255 255 255 / 0.72) 30%, rgb(255 255 255 / 0) 58%); transition: opacity 0.6s; }
+  .pillar-icon { transition: transform 0.7s var(--ease-tide); }
+  .pillar:hover .pillar-icon { transform: translateY(-4px); }
+  .pillar-more { opacity: 0.85; transition: opacity 0.5s, letter-spacing 0.6s var(--ease-tide); }
+  .pillar:hover .pillar-more { opacity: 1; letter-spacing: 0.26em; }
+  .pillar:focus-visible { outline: 2px solid var(--color-gold); outline-offset: -4px; }
+  @media (prefers-reduced-motion: reduce) { .pillar-img, .pillar-icon { transition: none; } .pillar:hover .pillar-img { transform: none; } }
+
   /* Same soft white-and-gold marble as the Welcome text panel */
   .services-marble {
     background-color: #f1efeb;
