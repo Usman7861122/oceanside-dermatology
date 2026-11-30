@@ -38,7 +38,7 @@ export const signatureSlides: TreatmentSlide[] = [
     description:
       "Medical-grade microneedling builds new collagen to refine texture, soften acne scars and firm the skin, with little downtime.",
     image: "/images/signature/microneedling.webp",
-    alt: "A dermaroller and serum vials on a white surface",
+    alt: "Microneedling pen gently treating the skin of the cheek",
     color: "#E2ECE8",
     decor: "/images/signature/t-dermaroller.webp",
   },
