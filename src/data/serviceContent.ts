@@ -1735,7 +1735,7 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "70% 35%",
     "photos": {
       "hero": "/images/services/allergic-reactions/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "Allergic Skin Reactions: dermatology care in Torrance",
       "one": "/images/services/allergic-reactions/one.webp",
       "oneAlt": "Woman touching an itchy spot on her arm",
       "two": "/images/services/allergic-reactions/two.webp",
@@ -2023,7 +2023,7 @@ export const serviceContent: ServiceContent[] = [
       "one": "/images/services/dry-skin/one.webp",
       "oneAlt": "Smiling woman moisturizing her skin at a mirror",
       "two": "/images/services/dry-skin/two.webp",
-      "twoAlt": "Smiling front desk team member"
+      "twoAlt": "Dry Skin skin care"
     },
     "overview": {
       "eyebrow": "Understanding Dry Skin",
@@ -2165,7 +2165,7 @@ export const serviceContent: ServiceContent[] = [
       "one": "/images/services/excessive-sweating/one.webp",
       "oneAlt": "Smiling woman applying deodorant",
       "two": "/images/services/excessive-sweating/two.webp",
-      "twoAlt": "Dr. Sophia Sandhu smiling with a patient in the exam room"
+      "twoAlt": "Excessive Sweating skin care"
     },
     "overview": {
       "eyebrow": "Understanding Excessive Sweating",
@@ -2591,7 +2591,7 @@ export const serviceContent: ServiceContent[] = [
       "one": "/images/services/warts/one.webp",
       "oneAlt": "Hands gently holding each other",
       "two": "/images/services/warts/two.webp",
-      "twoAlt": "Waiting room with curved wooden chairs"
+      "twoAlt": "Wart skin care"
     },
     "overview": {
       "eyebrow": "Understanding Warts",
@@ -3439,11 +3439,11 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/moles/hero.webp",
-      "heroAlt": "Reception at Oceanside Dermatology & Aesthetics in Torrance",
+      "heroAlt": "Mole Checks &: dermatology care in Torrance",
       "one": "/images/services/moles/one.webp",
       "oneAlt": "Dermatologist checking a mole with a dermatoscope",
       "two": "/images/services/moles/two.webp",
-      "twoAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet"
+      "twoAlt": "Mole Checks & skin care"
     },
     "overview": {
       "eyebrow": "Understanding Moles",
@@ -3723,9 +3723,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/basal-cell-carcinoma/hero.webp",
-      "heroAlt": "Waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Basal Cell Carcinoma: dermatology care in Torrance",
       "one": "/images/services/surgical/basal-cell-carcinoma/one.webp",
-      "oneAlt": "Reception desk under the Oceanside sign",
+      "oneAlt": "Basal Cell Carcinoma consultation with a dermatologist",
       "two": "/images/services/surgical/basal-cell-carcinoma/two.webp",
       "twoAlt": "Clinician examining a woman's arm"
     },
@@ -3867,9 +3867,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/squamous-cell-carcinoma/hero.webp",
-      "heroAlt": "Reception area with the Oceanside sign",
+      "heroAlt": "Squamous Cell Carcinoma: dermatology care in Torrance",
       "one": "/images/services/surgical/squamous-cell-carcinoma/one.webp",
-      "oneAlt": "Reception desk under the Oceanside sign",
+      "oneAlt": "Squamous Cell Carcinoma consultation with a dermatologist",
       "two": "/images/services/surgical/squamous-cell-carcinoma/two.webp",
       "twoAlt": "Clinician examining a woman's facial skin"
     },
@@ -4012,9 +4012,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/melanoma/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Melanoma: dermatology care in Torrance",
       "one": "/images/services/surgical/melanoma/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu checking a smiling patient's scalp",
+      "oneAlt": "Melanoma consultation with a dermatologist",
       "two": "/images/services/surgical/melanoma/two.webp",
       "twoAlt": "Doctor checking a mole with a dermatoscope"
     },
@@ -4156,9 +4156,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/precancerous-lesions/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "heroAlt": "Precancerous Lesions: dermatology care in Torrance",
       "one": "/images/services/surgical/precancerous-lesions/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu and a team member in the hallway",
+      "oneAlt": "Precancerous Lesions consultation with a dermatologist",
       "two": "/images/services/surgical/precancerous-lesions/two.webp",
       "twoAlt": "Mature woman in a sun hat holding sunscreen"
     },
@@ -4300,9 +4300,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/excisions/hero.webp",
-      "heroAlt": "Reception desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Surgical Excisions: dermatology care in Torrance",
       "one": "/images/services/surgical/excisions/one.webp",
-      "oneAlt": "Waiting room seating under a pendant light",
+      "oneAlt": "Surgical Excisions consultation with a dermatologist",
       "two": "/images/services/surgical/excisions/two.webp",
       "twoAlt": "Doctor putting on medical gloves"
     },
@@ -4442,9 +4442,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/electrodesiccation-and-curettage/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Electrodesiccation & Curettage: dermatology care in Torrance",
       "one": "/images/services/surgical/electrodesiccation-and-curettage/one.webp",
-      "oneAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "oneAlt": "Electrodesiccation & Curettage consultation with a dermatologist",
       "two": "/images/services/surgical/electrodesiccation-and-curettage/two.webp",
       "twoAlt": "Smiling patient in a dermatology clinic"
     },
@@ -4584,9 +4584,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/cryosurgery/hero.webp",
-      "heroAlt": "Waiting room seating with natural light",
+      "heroAlt": "Cryosurgery: dermatology care in Torrance",
       "one": "/images/services/surgical/cryosurgery/one.webp",
-      "oneAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "oneAlt": "Cryosurgery consultation with a dermatologist",
       "two": "/images/services/surgical/cryosurgery/two.webp",
       "twoAlt": "Cryotherapy treatment in a clinic"
     },
@@ -4727,9 +4727,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/incision-and-drainage/hero.webp",
-      "heroAlt": "Front desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Incision & Drainage: dermatology care in Torrance",
       "one": "/images/services/surgical/incision-and-drainage/one.webp",
-      "oneAlt": "Front desk under the Oceanside sign",
+      "oneAlt": "Incision & Drainage consultation with a dermatologist",
       "two": "/images/services/surgical/incision-and-drainage/two.webp",
       "twoAlt": "Caring for a small wound with a bandage"
     },
@@ -4870,9 +4870,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/benign-growth-removal/hero.webp",
-      "heroAlt": "Light-filled reception area",
+      "heroAlt": "Benign Growth: dermatology care in Torrance",
       "one": "/images/services/surgical/benign-growth-removal/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu smiling with a patient in the exam room",
+      "oneAlt": "Benign Growth consultation with a dermatologist",
       "two": "/images/services/surgical/benign-growth-removal/two.webp",
       "twoAlt": "Doctor examining a patient's skin"
     },
@@ -5015,9 +5015,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/cyst-and-lipoma-removal/hero.webp",
-      "heroAlt": "Front desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Cyst & Lipoma: dermatology care in Torrance",
       "one": "/images/services/surgical/cyst-and-lipoma-removal/one.webp",
-      "oneAlt": "Waiting room with curved wooden chairs",
+      "oneAlt": "Cyst & Lipoma consultation with a dermatologist",
       "two": "/images/services/surgical/cyst-and-lipoma-removal/two.webp",
       "twoAlt": "Dermatologist examining a smiling patient's skin"
     },
@@ -5158,9 +5158,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/surgical/earlobe-repair/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet",
+      "heroAlt": "Earlobe Repair: dermatology care in Torrance",
       "one": "/images/services/surgical/earlobe-repair/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu, wearing gloves, checking a patient's skin",
+      "oneAlt": "Earlobe Repair consultation with a dermatologist",
       "two": "/images/services/surgical/earlobe-repair/two.webp",
       "twoAlt": "Woman touching her ear"
     },
@@ -5586,9 +5586,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/lipoma/hero.webp",
-      "heroAlt": "Front desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Lipoma: dermatology care in Torrance",
       "one": "/images/services/lipoma/one.webp",
-      "oneAlt": "Smiling front desk team member",
+      "oneAlt": "Lipoma consultation with a dermatologist",
       "two": "/images/services/lipoma/two.webp",
       "twoAlt": "Woman applying lotion to her shoulder"
     },
@@ -5729,9 +5729,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/angiomas/hero.webp",
-      "heroAlt": "Reception desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Angioma: dermatology care in Torrance",
       "one": "/images/services/angiomas/one.webp",
-      "oneAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "oneAlt": "Angioma consultation with a dermatologist",
       "two": "/images/services/angiomas/two.webp",
       "twoAlt": "Woman with smooth, clear skin touching her face"
     },
@@ -5872,9 +5872,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/seborrheic-keratoses/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "heroAlt": "Seborrheic Keratosis: dermatology care in Torrance",
       "one": "/images/services/seborrheic-keratoses/one.webp",
-      "oneAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "oneAlt": "Seborrheic Keratosis consultation with a dermatologist",
       "two": "/images/services/seborrheic-keratoses/two.webp",
       "twoAlt": "Mature woman checking her skin in a mirror"
     },
@@ -6014,9 +6014,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/keloids/hero.webp",
-      "heroAlt": "Front desk team member at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Keloid: dermatology care in Torrance",
       "one": "/images/services/keloids/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu examining a patient's skin with a dermatoscope",
+      "oneAlt": "Keloid consultation with a dermatologist",
       "two": "/images/services/keloids/two.webp",
       "twoAlt": "Hands caring for a small mark on the skin"
     },
@@ -6156,9 +6156,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/scars/hero.webp",
-      "heroAlt": "Front desk under the Oceanside sign",
+      "heroAlt": "Scar: dermatology care in Torrance",
       "one": "/images/services/scars/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu and a team member in the hallway",
+      "oneAlt": "Scar consultation with a dermatologist",
       "two": "/images/services/scars/two.webp",
       "twoAlt": "Woman touching her smooth chin"
     },
@@ -6301,9 +6301,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/botox-and-dysport/hero.webp",
-      "heroAlt": "Front desk team member at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Botox & Dysport: dermatology care in Torrance",
       "one": "/images/services/cosmetic/botox-and-dysport/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu preparing a Botox treatment for a patient",
+      "oneAlt": "Botox & Dysport consultation with a dermatologist",
       "two": "/images/services/cosmetic/botox-and-dysport/two.webp",
       "twoAlt": "Mature woman with silver hair smoothing her forehead"
     },
@@ -6445,9 +6445,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/hyaluronic-acid-fillers/hero.webp",
-      "heroAlt": "Front desk under the Oceanside sign",
+      "heroAlt": "Hyaluronic Acid Fillers: dermatology care in Torrance",
       "one": "/images/services/cosmetic/hyaluronic-acid-fillers/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu treating a relaxed patient's face",
+      "oneAlt": "Hyaluronic Acid Fillers consultation with a dermatologist",
       "two": "/images/services/cosmetic/hyaluronic-acid-fillers/two.webp",
       "twoAlt": "Woman touching her smooth cheek"
     },
@@ -6589,9 +6589,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/sculptra/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Sculptra: dermatology care in Torrance",
       "one": "/images/services/cosmetic/sculptra/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu performing a facial treatment",
+      "oneAlt": "Sculptra consultation with a dermatologist",
       "two": "/images/services/cosmetic/sculptra/two.webp",
       "twoAlt": "Mature woman caring for her skin"
     },
@@ -6733,9 +6733,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/m22-stellar-ipl/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "M22 Stellar IPL: dermatology care in Torrance",
       "one": "/images/services/cosmetic/m22-stellar-ipl/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu and a team member in the hallway",
+      "oneAlt": "M22 Stellar IPL consultation with a dermatologist",
       "two": "/images/services/cosmetic/m22-stellar-ipl/two.webp",
       "twoAlt": "Woman receiving an IPL facial treatment"
     },
@@ -6878,9 +6878,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/ultraclear-laser/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "UltraClear Laser: dermatology care in Torrance",
       "one": "/images/services/cosmetic/ultraclear-laser/one.webp",
-      "oneAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "oneAlt": "UltraClear Laser consultation with a dermatologist",
       "two": "/images/services/cosmetic/ultraclear-laser/two.webp",
       "twoAlt": "Smiling woman with fresh, glowing skin"
     },
@@ -7022,9 +7022,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/resurfx/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet",
+      "heroAlt": "ResurFX: dermatology care in Torrance",
       "one": "/images/services/cosmetic/resurfx/one.webp",
-      "oneAlt": "Patient smiling during a skin check with Dr. Sophia Sandhu",
+      "oneAlt": "ResurFX consultation with a dermatologist",
       "two": "/images/services/cosmetic/resurfx/two.webp",
       "twoAlt": "Smiling woman with cream on her cheek"
     },
@@ -7166,9 +7166,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/q-switched-nd-yag/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Q-Switched Nd:YAG Laser: dermatology care in Torrance",
       "one": "/images/services/cosmetic/q-switched-nd-yag/one.webp",
-      "oneAlt": "Waiting room with curved wooden chairs",
+      "oneAlt": "Q-Switched Nd:YAG Laser consultation with a dermatologist",
       "two": "/images/services/cosmetic/q-switched-nd-yag/two.webp",
       "twoAlt": "Woman receiving a laser treatment for pigment"
     },
@@ -7311,9 +7311,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/multi-spot-nd-yag/hero.webp",
-      "heroAlt": "Waiting room seating with natural light",
+      "heroAlt": "Multi-Spot Nd:YAG Laser: dermatology care in Torrance",
       "one": "/images/services/cosmetic/multi-spot-nd-yag/one.webp",
-      "oneAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "oneAlt": "Multi-Spot Nd:YAG Laser consultation with a dermatologist",
       "two": "/images/services/cosmetic/multi-spot-nd-yag/two.webp",
       "twoAlt": "Woman wearing eye protection during a laser treatment"
     },
@@ -7457,9 +7457,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/fractional-laser-resurfacing/hero.webp",
-      "heroAlt": "Reception at Oceanside Dermatology & Aesthetics in Torrance",
+      "heroAlt": "Fractional Laser Resurfacing: dermatology care in Torrance",
       "one": "/images/services/cosmetic/fractional-laser-resurfacing/one.webp",
-      "oneAlt": "Team member on the phone helping a patient book a visit",
+      "oneAlt": "Fractional Laser Resurfacing consultation with a dermatologist",
       "two": "/images/services/cosmetic/fractional-laser-resurfacing/two.webp",
       "twoAlt": "Patient relaxing during a laser skin treatment"
     },
@@ -7746,9 +7746,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/chemical-peels/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Customized Chemical Peels: dermatology care in Torrance",
       "one": "/images/services/cosmetic/chemical-peels/one.webp",
-      "oneAlt": "Waiting room seating under a pendant light",
+      "oneAlt": "Customized Chemical Peels consultation with a dermatologist",
       "two": "/images/services/cosmetic/chemical-peels/two.webp",
       "twoAlt": "Chemical peel being applied with a soft brush"
     },
@@ -7889,9 +7889,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/acne-scar-treatment/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Acne Scar: dermatology care in Torrance",
       "one": "/images/services/cosmetic/acne-scar-treatment/one.webp",
-      "oneAlt": "Waiting room with curved wooden chairs",
+      "oneAlt": "Acne Scar consultation with a dermatologist",
       "two": "/images/services/cosmetic/acne-scar-treatment/two.webp",
       "twoAlt": "Woman with clear, smooth skin"
     },
@@ -8036,9 +8036,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/scar-treatment/hero.webp",
-      "heroAlt": "Reception desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Cosmetic Scar: dermatology care in Torrance",
       "one": "/images/services/cosmetic/scar-treatment/one.webp",
-      "oneAlt": "Front desk under the Oceanside sign",
+      "oneAlt": "Cosmetic Scar consultation with a dermatologist",
       "two": "/images/services/cosmetic/scar-treatment/two.webp",
       "twoAlt": "Woman gently massaging lotion into her arm"
     },
@@ -8183,9 +8183,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/sun-spots-and-sun-damage/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "Sun Spot & Sun Damage: dermatology care in Torrance",
       "one": "/images/services/cosmetic/sun-spots-and-sun-damage/one.webp",
-      "oneAlt": "Reception desk under the Oceanside sign",
+      "oneAlt": "Sun Spot & Sun Damage consultation with a dermatologist",
       "two": "/images/services/cosmetic/sun-spots-and-sun-damage/two.webp",
       "twoAlt": "Woman applying sunscreen to her face"
     },
@@ -8331,7 +8331,7 @@ export const serviceContent: ServiceContent[] = [
       "hero": "/images/services/cosmetic/rosacea-and-redness/hero.webp",
       "heroAlt": "Rosacea & Redness: dermatology care in Torrance",
       "one": "/images/services/cosmetic/rosacea-and-redness/one.webp",
-      "oneAlt": "Waiting room seating under a pendant light",
+      "oneAlt": "Rosacea & Redness consultation with a dermatologist",
       "two": "/images/services/cosmetic/rosacea-and-redness/two.webp",
       "twoAlt": "Woman with calm, clear skin"
     },
@@ -8475,9 +8475,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/facial-and-leg-veins/hero.webp",
-      "heroAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "heroAlt": "Facial & Leg Vein: dermatology care in Torrance",
       "one": "/images/services/cosmetic/facial-and-leg-veins/one.webp",
-      "oneAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "oneAlt": "Facial & Leg Vein consultation with a dermatologist",
       "two": "/images/services/cosmetic/facial-and-leg-veins/two.webp",
       "twoAlt": "Woman with smooth, calm skin touching her face"
     },
@@ -8620,9 +8620,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/tattoo-removal/hero.webp",
-      "heroAlt": "Reception at Oceanside Dermatology & Aesthetics in Torrance",
+      "heroAlt": "Laser Tattoo: dermatology care in Torrance",
       "one": "/images/services/cosmetic/tattoo-removal/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu, wearing gloves, checking a patient's skin",
+      "oneAlt": "Laser Tattoo consultation with a dermatologist",
       "two": "/images/services/cosmetic/tattoo-removal/two.webp",
       "twoAlt": "Laser tattoo removal on an arm"
     },
@@ -8764,9 +8764,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/sebaceous-hyperplasia/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "Sebaceous Hyperplasia: dermatology care in Torrance",
       "one": "/images/services/cosmetic/sebaceous-hyperplasia/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu treating a small growth on a patient's face",
+      "oneAlt": "Sebaceous Hyperplasia consultation with a dermatologist",
       "two": "/images/services/cosmetic/sebaceous-hyperplasia/two.webp",
       "twoAlt": "Woman with cream on her cheek in profile"
     },
@@ -8909,9 +8909,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/skin-tags/hero.webp",
-      "heroAlt": "Front desk team member at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Cosmetic Skin Tag: dermatology care in Torrance",
       "one": "/images/services/cosmetic/skin-tags/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu removing a small skin growth",
+      "oneAlt": "Cosmetic Skin Tag consultation with a dermatologist",
       "two": "/images/services/cosmetic/skin-tags/two.webp",
       "twoAlt": "Woman touching the smooth skin of her neck"
     },
@@ -9054,9 +9054,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/moles/hero.webp",
-      "heroAlt": "Light-filled reception area",
+      "heroAlt": "Cosmetic Mole: dermatology care in Torrance",
       "one": "/images/services/cosmetic/moles/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu checking a smiling patient's scalp",
+      "oneAlt": "Cosmetic Mole consultation with a dermatologist",
       "two": "/images/services/cosmetic/moles/two.webp",
       "twoAlt": "Woman with flawless skin in profile"
     },
@@ -9199,9 +9199,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/seborrheic-keratoses/hero.webp",
-      "heroAlt": "Reception area with the Oceanside sign",
+      "heroAlt": "Seborrheic Keratosis: dermatology care in Torrance",
       "one": "/images/services/cosmetic/seborrheic-keratoses/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "oneAlt": "Seborrheic Keratosis consultation with a dermatologist",
       "two": "/images/services/cosmetic/seborrheic-keratoses/two.webp",
       "twoAlt": "Smiling mature woman with healthy skin"
     },
@@ -9344,9 +9344,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/dermatosis-papulosa-nigra/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "Dermatosis Papulosa Nigra: dermatology care in Torrance",
       "one": "/images/services/cosmetic/dermatosis-papulosa-nigra/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu treating small facial spots",
+      "oneAlt": "Dermatosis Papulosa Nigra consultation with a dermatologist",
       "two": "/images/services/cosmetic/dermatosis-papulosa-nigra/two.webp",
       "twoAlt": "Smiling woman with an even complexion"
     },
@@ -9489,9 +9489,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/angiomas/hero.webp",
-      "heroAlt": "Reception area with the Oceanside sign",
+      "heroAlt": "Cosmetic Angioma: dermatology care in Torrance",
       "one": "/images/services/cosmetic/angiomas/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu treating a small spot on a patient's face",
+      "oneAlt": "Cosmetic Angioma consultation with a dermatologist",
       "two": "/images/services/cosmetic/angiomas/two.webp",
       "twoAlt": "Woman with glowing skin touching her cheeks"
     },
@@ -9778,9 +9778,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/atopic-dermatitis-and-eczema/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "Eczema: dermatology care in Torrance",
       "one": "/images/services/pediatric/atopic-dermatitis-and-eczema/one.webp",
-      "oneAlt": "Waiting room with curved wooden chairs",
+      "oneAlt": "Eczema consultation with a dermatologist",
       "two": "/images/services/pediatric/atopic-dermatitis-and-eczema/two.webp",
       "twoAlt": "Mother applying cream to her son's face"
     },
@@ -9922,9 +9922,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/acne/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "heroAlt": "Teen Acne: dermatology care in Torrance",
       "one": "/images/services/pediatric/acne/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet",
+      "oneAlt": "Teen Acne consultation with a dermatologist",
       "two": "/images/services/pediatric/acne/two.webp",
       "twoAlt": "Teenager washing her face at the mirror"
     },
@@ -10066,9 +10066,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/psoriasis/hero.webp",
-      "heroAlt": "Waiting room with curved wooden chairs",
+      "heroAlt": "Psoriasis: dermatology care in Torrance",
       "one": "/images/services/pediatric/psoriasis/one.webp",
-      "oneAlt": "Smiling front desk team member",
+      "oneAlt": "Psoriasis consultation with a dermatologist",
       "two": "/images/services/pediatric/psoriasis/two.webp",
       "twoAlt": "Mother applying cream to her baby's arm"
     },
@@ -10210,9 +10210,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/rashes/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "heroAlt": "Rash: dermatology care in Torrance",
       "one": "/images/services/pediatric/rashes/one.webp",
-      "oneAlt": "Waiting room with curved wooden chairs",
+      "oneAlt": "Rash consultation with a dermatologist",
       "two": "/images/services/pediatric/rashes/two.webp",
       "twoAlt": "Parent applying cream to a baby's skin"
     },
@@ -10354,9 +10354,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/insect-bites/hero.webp",
-      "heroAlt": "Bright waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Insect Bite: dermatology care in Torrance",
       "one": "/images/services/pediatric/insect-bites/one.webp",
-      "oneAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "oneAlt": "Insect Bite consultation with a dermatologist",
       "two": "/images/services/pediatric/insect-bites/two.webp",
       "twoAlt": "Parent applying insect repellent to a child's arm"
     },
@@ -10498,9 +10498,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/warts/hero.webp",
-      "heroAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "heroAlt": "Wart: dermatology care in Torrance",
       "one": "/images/services/pediatric/warts/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "oneAlt": "Wart consultation with a dermatologist",
       "two": "/images/services/pediatric/warts/two.webp",
       "twoAlt": "Parent holding a child's hand"
     },
@@ -10643,9 +10643,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/molluscum/hero.webp",
-      "heroAlt": "Reception at Oceanside Dermatology & Aesthetics in Torrance",
+      "heroAlt": "Molluscum: dermatology care in Torrance",
       "one": "/images/services/pediatric/molluscum/one.webp",
-      "oneAlt": "Team member on the phone helping a patient book a visit",
+      "oneAlt": "Molluscum consultation with a dermatologist",
       "two": "/images/services/pediatric/molluscum/two.webp",
       "twoAlt": "Mother and toddler after bath time"
     },
@@ -10787,9 +10787,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/impetigo-and-bacterial-infections/hero.webp",
-      "heroAlt": "Front desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Impetigo: dermatology care in Torrance",
       "one": "/images/services/pediatric/impetigo-and-bacterial-infections/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet",
+      "oneAlt": "Impetigo consultation with a dermatologist",
       "two": "/images/services/pediatric/impetigo-and-bacterial-infections/two.webp",
       "twoAlt": "Pediatrician talking with a young patient and her mother"
     },
@@ -10931,9 +10931,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/fungal-infections/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet",
+      "heroAlt": "Fungal Infection: dermatology care in Torrance",
       "one": "/images/services/pediatric/fungal-infections/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu talking with a patient in the exam room",
+      "oneAlt": "Fungal Infection consultation with a dermatologist",
       "two": "/images/services/pediatric/fungal-infections/two.webp",
       "twoAlt": "Child's bare feet in the grass"
     },
@@ -11077,7 +11077,7 @@ export const serviceContent: ServiceContent[] = [
       "hero": "/images/services/pediatric/alopecia-areata/hero.webp",
       "heroAlt": "Alopecia Areata: dermatology care in Torrance",
       "one": "/images/services/pediatric/alopecia-areata/one.webp",
-      "oneAlt": "Smiling front desk team member",
+      "oneAlt": "Alopecia Areata consultation with a dermatologist",
       "two": "/images/services/pediatric/alopecia-areata/two.webp",
       "twoAlt": "Mother brushing her daughter's hair"
     },
@@ -11219,9 +11219,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/tele/new-rashes/hero.webp",
-      "heroAlt": "Smiling front desk team member",
+      "heroAlt": "New Rash: dermatology care in Torrance",
       "one": "/images/services/tele/new-rashes/one.webp",
-      "oneAlt": "Dr. Sophia Sandhu explaining a treatment to a patient",
+      "oneAlt": "New Rash consultation with a dermatologist",
       "two": "/images/services/tele/new-rashes/two.webp",
       "twoAlt": "Woman on an online visit with her doctor"
     },
@@ -11363,9 +11363,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/tele/acne/hero.webp",
-      "heroAlt": "Team member on the phone helping a patient book a visit",
+      "heroAlt": "Acne: dermatology care in Torrance",
       "one": "/images/services/tele/acne/one.webp",
-      "oneAlt": "Team member on the phone helping a patient book a visit",
+      "oneAlt": "Acne consultation with a dermatologist",
       "two": "/images/services/tele/acne/two.webp",
       "twoAlt": "Young woman on a video visit with her doctor"
     },
@@ -11507,9 +11507,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/tele/eczema/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu laughing with a team member",
+      "heroAlt": "Eczema: dermatology care in Torrance",
       "one": "/images/services/tele/eczema/one.webp",
-      "oneAlt": "Smiling front desk team member",
+      "oneAlt": "Eczema consultation with a dermatologist",
       "two": "/images/services/tele/eczema/two.webp",
       "twoAlt": "Dermatologist on a video consultation"
     },
@@ -11651,9 +11651,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/tele/follow-up-care/hero.webp",
-      "heroAlt": "Dr. Sophia Sandhu and a team member reviewing a tablet",
+      "heroAlt": "Follow-Up: dermatology care in Torrance",
       "one": "/images/services/tele/follow-up-care/one.webp",
-      "oneAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "oneAlt": "Follow-Up consultation with a dermatologist",
       "two": "/images/services/tele/follow-up-care/two.webp",
       "twoAlt": "Doctor smiling during a telehealth visit"
     },
