@@ -16,7 +16,7 @@ export const services: Service[] = [
     title: "Medical Dermatology",
     kind: "Medical",
     image: "/images/services/medical.webp",
-    alt: "Dr. Sophia Sandhu examining a patient's skin with a dermatoscope",
+    alt: "Dermatologist examining a woman's skin with a magnifier",
     summary:
       "Expert diagnosis and treatment for skin, hair and nail conditions, for every skin type.",
     treatments: ["Acne and rosacea", "Eczema and psoriasis", "Hair loss", "Melasma and pigment"],
@@ -25,8 +25,8 @@ export const services: Service[] = [
   {
     title: "Surgical & Skin Cancer",
     kind: "Surgical",
-    image: "/images/practice/dr-gloves.webp",
-    alt: "Patient smiling during a skin check with Dr. Sophia Sandhu",
+    image: "/images/services/surgical.webp",
+    alt: "Dermatologist checking a mole on a patient's arm",
     summary:
       "Thorough skin cancer screenings and precise removal of growths, with natural-looking results.",
     treatments: ["Skin cancer screenings", "Basal cell, squamous cell, melanoma", "Mole, cyst and lipoma removal", "Earlobe repair"],

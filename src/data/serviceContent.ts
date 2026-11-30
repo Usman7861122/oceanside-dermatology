@@ -3155,7 +3155,7 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/skin-cancer-screenings/hero.webp",
-      "heroAlt": "Front desk team member at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Skin Cancer Screenings: dermatology care in Torrance",
       "one": "/images/services/skin-cancer-screenings/one.webp",
       "oneAlt": "Dermatologist examining a patient's arm with a dermatoscope",
       "two": "/images/services/skin-cancer-screenings/two.webp",
@@ -7602,9 +7602,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/medical-grade-microneedling/hero.webp",
-      "heroAlt": "Waiting room at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "Medical-Grade Microneedling: dermatology care in Torrance",
       "one": "/images/services/cosmetic/medical-grade-microneedling/one.webp",
-      "oneAlt": "Reception desk under the Oceanside sign",
+      "oneAlt": "Medical-Grade Microneedling consultation with a dermatologist",
       "two": "/images/services/cosmetic/medical-grade-microneedling/two.webp",
       "twoAlt": "Woman applying a serum to glowing skin"
     },
@@ -8329,7 +8329,7 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/rosacea-and-redness/hero.webp",
-      "heroAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "heroAlt": "Rosacea & Redness: dermatology care in Torrance",
       "one": "/images/services/cosmetic/rosacea-and-redness/one.webp",
       "oneAlt": "Waiting room seating under a pendant light",
       "two": "/images/services/cosmetic/rosacea-and-redness/two.webp",
@@ -9634,9 +9634,9 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/cosmetic/prp-for-hair-loss/hero.webp",
-      "heroAlt": "Front desk at Oceanside Dermatology & Aesthetics",
+      "heroAlt": "PRP for Hair Loss: dermatology care in Torrance",
       "one": "/images/services/cosmetic/prp-for-hair-loss/one.webp",
-      "oneAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "oneAlt": "PRP for Hair Loss consultation with a dermatologist",
       "two": "/images/services/cosmetic/prp-for-hair-loss/two.webp",
       "twoAlt": "Woman brushing long, healthy hair"
     },
@@ -11075,7 +11075,7 @@ export const serviceContent: ServiceContent[] = [
     "heroPosition": "center",
     "photos": {
       "hero": "/images/services/pediatric/alopecia-areata/hero.webp",
-      "heroAlt": "Reception desk with the Sophia Sandhu M.D. name",
+      "heroAlt": "Alopecia Areata: dermatology care in Torrance",
       "one": "/images/services/pediatric/alopecia-areata/one.webp",
       "oneAlt": "Smiling front desk team member",
       "two": "/images/services/pediatric/alopecia-areata/two.webp",
