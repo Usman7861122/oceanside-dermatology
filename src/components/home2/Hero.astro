@@ -19,10 +19,9 @@ import { heroWords } from "../../data/site";
   >
     <source src="/video/hero.mp4" type="video/mp4" />
   </video>
-  <!-- No dark shade: a soft white glow behind the words keeps them readable on the bright video -->
-  <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_48%_42%_at_50%_52%,rgb(255_255_255/0.82)_0%,rgb(255_255_255/0.55)_45%,transparent_78%)]"></div>
+  <!-- No overlay on the video. The text carries its own soft light halo so it stays readable. -->
 
-  <div class="mx-auto w-full max-w-4xl px-5 text-center">
+  <div class="hero-text mx-auto w-full max-w-4xl px-5 text-center">
     <p class="text-[0.8rem] font-light tracking-[3px] uppercase text-ink [text-wrap:balance] sm:text-[0.875rem]" data-reveal>
       Medical · Surgical · Cosmetic · Pediatric
     </p>
@@ -49,3 +48,9 @@ import { heroWords } from "../../data/site";
     </div>
   </div>
 </section>
+
+<style>
+  .hero-text :global(p), .hero-text :global(h1), .hero-text :global(p span) {
+    text-shadow: 0 0 14px rgb(255 255 255 / 0.95), 0 0 28px rgb(255 255 255 / 0.7);
+  }
+</style>
