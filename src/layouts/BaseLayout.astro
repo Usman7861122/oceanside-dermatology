@@ -6,8 +6,8 @@ import MobileBar from "../components/MobileBar.astro";
 import CookieBanner from "../components/CookieBanner.astro";
 import { site, nav } from "../data/site";
 
-interface Props { title?: string; description?: string; image?: string; noindex?: boolean; bright?: boolean }
-const { title = site.title, description = site.description, image = "/video/hero-poster.jpg", noindex = false, bright = false } = Astro.props;
+interface Props { title?: string; description?: string; image?: string; noindex?: boolean; bright?: boolean; altFonts?: boolean }
+const { title = site.title, description = site.description, image = "/video/hero-poster.jpg", noindex = false, bright = false, altFonts = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, "https://www.oceansidederm.com").toString();
 
 const schema = {
@@ -47,12 +47,14 @@ const schema = {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Jost:wght@300;400;500&display=swap"
+      href={altFonts
+        ? "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+        : "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Jost:wght@300;400;500&display=swap"}
     />
     <link rel="preload" as="image" href="/video/hero-poster.jpg" />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </head>
-  <body class={bright ? "theme-bright" : undefined}>
+  <body class={[bright && "theme-bright", altFonts && "fonts-lora"].filter(Boolean).join(" ") || undefined}>
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
     <Header client:load nav={nav} phone={site.phone} phoneHref={site.phoneHref} appointmentHref={site.appointmentHref} />
     <main id="main"><slot /></main>

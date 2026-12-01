@@ -349,3 +349,11 @@
 .theme-bright footer img[src$="logo-wordmark-white.webp"] { content: url("/images/logo-wordmark.webp"); }
 .theme-bright footer [class*="text-gold-soft"] { color: var(--color-gold) !important; }
 .theme-bright div.fixed.bottom-0.bg-ink { background: #fff; color: var(--color-ink); border-top: 1px solid rgb(15 34 41 / 0.1); box-shadow: 0 -10px 30px -20px rgb(15 34 41 / 0.35); }
+
+/* Home 2 only: Lora (headings) + Inter (body). Set on <body> so every
+   font-display / font-sans utility on the page picks them up. */
+body.fonts-lora {
+  --font-display: "Lora", "Times New Roman", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-sans);
+}

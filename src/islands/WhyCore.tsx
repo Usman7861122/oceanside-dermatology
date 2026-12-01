@@ -187,7 +187,7 @@ const Amp = ({ fill, stroke }: { fill: string; stroke?: string }) => (
     y="0"
     textAnchor="middle"
     dominantBaseline="central"
-    fontFamily='"Libre Caslon Display", "Times New Roman", serif'
+    style={{ fontFamily: 'var(--font-display, "Libre Caslon Display"), serif' }}
     fontSize="46"
     fill={fill}
     stroke={stroke}
@@ -481,11 +481,11 @@ const PlateNumber = ({ slab, n, main = false }: { slab: SlabType; n: number; mai
   const [x, y] = project(k, k, CX, slab.top);
   const plane = `matrix(${FACE_MATRIX.top} 0 0) rotate(-45)`;
   const label = String(n).padStart(2, "0");
-  const text = { textAnchor: "middle" as const, dominantBaseline: "central" as const, fontSize: 25, fontWeight: 500, letterSpacing: 2.5, fontFamily: "Jost, sans-serif" };
+  const text = { textAnchor: "middle" as const, dominantBaseline: "central" as const, fontSize: 25, fontWeight: 500, letterSpacing: 2.5, };
   return (
     <g transform={`translate(${x.toFixed(2)} ${y.toFixed(2)})`} aria-hidden>
-      <text {...text} transform={`translate(0 0.9) ${plane}`} fill="#FFFFFF" opacity="0.95">{label}</text>
-      <text {...text} transform={plane} fill={main ? GOLD : "#BCC6C3"}>{label}</text>
+      <text {...text} style={{ fontFamily: "var(--font-sans, Jost), sans-serif" }} transform={`translate(0 0.9) ${plane}`} fill="#FFFFFF" opacity="0.95">{label}</text>
+      <text {...text} style={{ fontFamily: "var(--font-sans, Jost), sans-serif" }} transform={plane} fill={main ? GOLD : "#BCC6C3"}>{label}</text>
     </g>
   );
 };
