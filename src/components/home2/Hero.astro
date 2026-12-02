@@ -17,6 +17,8 @@ import { heroWords } from "../../data/site";
     poster="/video/hero-poster.jpg"
     aria-hidden="true"
   >
+    <!-- Full-quality original, served from the CloudFront CDN; local copy as fallback -->
+    <source src="https://d216ujrdi95jbi.cloudfront.net/oceanside-dermatology/hero.mp4" type="video/mp4" />
     <source src="/video/hero.mp4" type="video/mp4" />
   </video>
   <!-- Very soft light fade only behind the text at the bottom; the sign above stays fully clear -->
