@@ -12,6 +12,9 @@ export type MenuCategory = {
   blurb: string;
   image: string;
   imageAlt: string;
+  // Optional photo for the header mega menu (Dr. Sandhu's own office photos); falls back to image.
+  menuImage?: string;
+  menuImageAlt?: string;
   groups: MenuGroup[];
   // Optional short "how it works" steps, shown in the mega menu for categories with few items.
   steps?: { title: string; text: string }[];
@@ -37,6 +40,8 @@ export const serviceMenu: MenuCategory[] = [
     href: "/medical-dermatology",
     blurb: "Expert care for skin, hair and nail conditions, for every skin type.",
     image: "/images/services/medical.webp",
+    menuImage: "/images/services/menu-medical.webp",
+    menuImageAlt: "Dr. Sophia Sandhu examining a patient's skin with a dermatoscope",
     imageAlt: "Dermatologist examining a woman's skin with a magnifier",
     groups: [
       { title: "Acne & Inflammation", items: items("/medical-dermatology", ["Acne", "Rosacea", "Eczema", "Psoriasis", "Contact Dermatitis", "Perioral Dermatitis", "Hidradenitis Suppurativa", "Seborrheic Dermatitis"]) },
@@ -53,6 +58,8 @@ export const serviceMenu: MenuCategory[] = [
     href: "/surgical-dermatology",
     blurb: "Precise removal of skin cancers and growths, with natural-looking results.",
     image: "/images/services/surgical.webp",
+    menuImage: "/images/services/menu-surgical.webp",
+    menuImageAlt: "Dr. Sophia Sandhu examining a patient's face in her Torrance office",
     imageAlt: "Dermatologist checking a mole on a patient's arm",
     groups: [
       { title: "Skin Cancer Treatment", items: items("/surgical-dermatology", ["Basal Cell Carcinoma", "Squamous Cell Carcinoma", "Melanoma", "Precancerous Lesions"]) },
@@ -66,9 +73,11 @@ export const serviceMenu: MenuCategory[] = [
     href: "/cosmetic-dermatology",
     blurb: "Less is more. Natural beauty, thoughtfully enhanced.",
     image: "/images/services/injectables.webp",
+    menuImage: "/images/services/menu-cosmetic.webp",
+    menuImageAlt: "Dr. Sophia Sandhu performing a laser treatment",
     imageAlt: "Smiling woman with smooth, radiant skin framing her face with her hands",
     groups: [
-      { title: "Injectables", items: items("/cosmetic-dermatology", ["Botox & Dysport", "Hyaluronic Acid Fillers", "Sculptra"]) },
+      { title: "Injectables", items: items("/cosmetic-dermatology", ["Botox", "Hyaluronic Acid Fillers", "Sculptra"]) },
       { title: "Lasers & Light", items: items("/cosmetic-dermatology", ["M22 Stellar IPL", "UltraClear Laser", "ResurFX", "Q-Switched Nd:YAG", "Multi-Spot Nd:YAG"]) },
       { title: "Skin Rejuvenation", items: items("/cosmetic-dermatology", ["Fractional Laser Resurfacing", "Medical-Grade Microneedling", "Chemical Peels", "Acne Scar Treatment", "Scar Treatment"]) },
       { title: "Spots, Veins & Redness", items: items("/cosmetic-dermatology", ["Sun Spots & Sun Damage", "Rosacea & Redness", "Facial & Leg Veins", "Tattoo Removal"]) },

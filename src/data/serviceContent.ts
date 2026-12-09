@@ -6288,31 +6288,31 @@ export const serviceContent: ServiceContent[] = [
     ]
   },
   {
-    "slug": "botox-and-dysport",
+    "slug": "botox",
     "category": "cosmetic-dermatology",
     "group": "Injectables",
-    "name": "Botox & Dysport",
-    "localTopic": "Botox & Dysport",
-    "title": "Botox & Dysport",
+    "name": "Botox",
+    "localTopic": "Botox",
+    "title": "Botox",
     "accent": "in Torrance, CA",
-    "metaTitle": "Botox & Dysport in Torrance, CA | Oceanside Dermatology & Aesthetics",
-    "description": "Botox and Dysport in Torrance, CA by a board-certified dermatologist. Natural-looking results for frown lines, forehead lines and crow's feet.",
+    "metaTitle": "Botox in Torrance, CA | Oceanside Dermatology & Aesthetics",
+    "description": "Botox in Torrance, CA by a board-certified dermatologist. Natural-looking results for frown lines, forehead lines and crow's feet.",
     "lede": "Soften frown lines and crow's feet for a fresh, natural look.",
     "heroPosition": "center",
     "photos": {
-      "hero": "/images/services/cosmetic/botox-and-dysport/hero.webp",
-      "heroAlt": "Botox & Dysport: dermatology care in Torrance",
-      "one": "/images/services/cosmetic/botox-and-dysport/one.webp",
-      "oneAlt": "Botox & Dysport consultation with a dermatologist",
-      "two": "/images/services/cosmetic/botox-and-dysport/two.webp",
+      "hero": "/images/services/cosmetic/botox/hero.webp",
+      "heroAlt": "Botox: dermatology care in Torrance",
+      "one": "/images/services/cosmetic/botox/one.webp",
+      "oneAlt": "Botox consultation with a dermatologist",
+      "two": "/images/services/cosmetic/botox/two.webp",
       "twoAlt": "Mature woman with silver hair smoothing her forehead"
     },
     "overview": {
-      "eyebrow": "Understanding Botox & Dysport",
-      "title": "What are",
-      "accent": "Botox & Dysport?",
+      "eyebrow": "Understanding Botox",
+      "title": "What is",
+      "accent": "Botox?",
       "text": [
-        "Botox and Dysport are neuromodulators, also called wrinkle relaxers. They temporarily relax facial muscles to smooth dynamic wrinkles, like frown lines or crow's feet.",
+        "Botox is a neuromodulator, also called a wrinkle relaxer. It temporarily relaxes facial muscles to smooth dynamic wrinkles, like frown lines or crow's feet.",
         "Results appear within days and usually last a few months. Treatment takes minutes, with little to no downtime.",
         "Our philosophy is that less is more. Dr. Sandhu aims for a refreshed, natural look, never a frozen one."
       ],
@@ -6332,7 +6332,7 @@ export const serviceContent: ServiceContent[] = [
       ]
     },
     "candidates": {
-      "title": "Are Botox & Dysport",
+      "title": "Is Botox",
       "accent": "right for you?",
       "text": "A consultation with Dr. Sandhu is the best way to know which option fits your skin and goals.",
       "conditionsTitle": "What we help with",

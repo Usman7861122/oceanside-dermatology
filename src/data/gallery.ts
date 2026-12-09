@@ -1,39 +1,38 @@
-// Gallery page photos: professional photos of the practice (Nov 2026 shoot), plus two South Bay views.
+// Gallery page photos: Dr. Sandhu's own picks from the Nov 2026 practice shoot (file names match the shoot).
 export const galleryTopics = [
   { key: "practice", label: "Our Office" },
   { key: "care", label: "Care with Dr. Sandhu" },
   { key: "team", label: "Our Team" },
-  { key: "southbay", label: "The South Bay" },
+  { key: "building", label: "Find Us" },
 ] as const;
 export type GalleryTopic = (typeof galleryTopics)[number]["key"];
 
 export interface GalleryPhoto { src: string; alt: string; title: string; topic: GalleryTopic; big?: boolean }
 
-const p = (name: string) => `/images/practice/${name}.webp`;
+const p = (name: string) => `/images/gallery/${name}.webp`;
 
 export const galleryPhotos: GalleryPhoto[] = [
-  { src: p("reception-sign"), alt: "Oceanside Dermatology & Aesthetics sign on the white reception wall", title: "Welcome to Oceanside", topic: "practice" },
-  { src: p("patient-stories"), alt: "Dr. Sophia Sandhu smiling in her exam room", title: "A warm welcome", topic: "care" },
-  { src: p("waiting-room"), alt: "Bright waiting room with curved wooden chairs, a round table and a pendant light", title: "Our waiting room", topic: "practice" },
-  { src: p("front-desk-team"), alt: "Front desk team member smiling at the reception desk", title: "Friendly front desk", topic: "team" },
-  { src: p("dr-gloves"), alt: "Patient smiling during a skin check with Dr. Sophia Sandhu", title: "Gentle, careful hands", topic: "care" },
-  { src: p("reception"), alt: "Reception desk with an olive tree and the Sophia Sandhu M.D. name", title: "Reception", topic: "practice" },
-  { src: p("team-hallway"), alt: "Dr. Sandhu laughing with a team member in the hallway", title: "A close-knit team", topic: "team" },
-  { src: p("dr-explains"), alt: "Dr. Sophia Sandhu explaining a treatment", title: "Time to talk it through", topic: "care" },
-  { src: p("waiting-room-2"), alt: "Waiting room with natural light and gold-accented chairs", title: "Calm and bright", topic: "practice" },
-  { src: p("dr-talks"), alt: "Dr. Sophia Sandhu explaining what to expect to a patient", title: "Clear answers", topic: "care" },
-  { src: p("front-desk-call"), alt: "Team member answering the phone at the front desk", title: "Here to help you book", topic: "team" },
-  { src: p("skin-exam-face"), alt: "Dr. Sandhu examining a patient's face with a dermatoscope", title: "A closer look", topic: "care" },
-  { src: p("front-desk"), alt: "Front desk with the Oceanside sign and a team member at work", title: "Our front desk", topic: "practice" },
-  { src: p("treatment-explained"), alt: "Dr. Sandhu holding a treatment device and smiling in the exam room", title: "Clear explanations", topic: "care" },
-  { src: p("team-chat"), alt: "Dr. Sandhu and a team member reviewing a tablet together", title: "Planning your visit", topic: "team" },
-  { src: p("dr-prepares"), alt: "Dr. Sophia Sandhu preparing a patient for treatment", title: "Thorough care", topic: "care" },
-  { src: p("waiting-room-tall"), alt: "Waiting room seating under a crystal pendant light", title: "Comfort from the start", topic: "practice" },
-  { src: p("dr-at-work"), alt: "Dr. Sophia Sandhu in her bright exam room", title: "Care that listens", topic: "care" },
-  { src: p("front-desk-sign"), alt: "Reception desk under the Oceanside Dermatology & Aesthetics sign", title: "Easy check-in", topic: "team" },
-  { src: p("dr-smile"), alt: "Dr. Sophia Sandhu talking with a patient", title: "Relaxed visits", topic: "care" },
-  { src: p("reception-wide"), alt: "Reception area with tall windows and an olive tree", title: "Light-filled reception", topic: "practice" },
-  { src: p("team-hallway-tall"), alt: "Dr. Sandhu and a team member talking in the hallway", title: "Working together", topic: "team" },
-  { src: "/images/south-bay-pier.webp", alt: "South Bay pier stretching into the ocean at sunset", title: "Close to home", topic: "southbay" },
-  { src: "/images/palos-verdes-coast.webp", alt: "Palos Verdes coastline at sunset", title: "Serving the South Bay", topic: "southbay" },
+  { src: p("dsc-9027"), alt: "Reception with an olive tree and the Oceanside Dermatology & Aesthetics sign", title: "Welcome to Oceanside", topic: "practice" },
+  { src: p("dsc-9112"), alt: "Dr. Sophia Sandhu laughing with a patient in her exam room", title: "A warm welcome", topic: "care" },
+  { src: p("dsc-9051"), alt: "Bright waiting room with curved wooden chairs and a pendant light", title: "Our waiting room", topic: "practice" },
+  { src: p("dsc-9280"), alt: "Dr. Sandhu and a team member talking in the hallway", title: "A close-knit team", topic: "team" },
+  { src: p("dsc-9115"), alt: "Dr. Sophia Sandhu talking with a patient in the exam room", title: "Time to talk it through", topic: "care" },
+  { src: p("dsc-9033"), alt: "Reception desk under the Oceanside sign", title: "Reception", topic: "practice" },
+  { src: p("dsc-9352"), alt: "Dr. Sandhu performing a laser treatment with an assistant", title: "Advanced laser care", topic: "care" },
+  { src: p("dsc-9296"), alt: "Dr. Sandhu and a team member reviewing a tablet together", title: "Planning your visit", topic: "team" },
+  { src: p("dsc-9081"), alt: "Team member working at the front desk", title: "Our front desk", topic: "practice" },
+  { src: p("dsc-9153"), alt: "Dr. Sandhu explaining a treatment to a patient", title: "Clear explanations", topic: "care" },
+  { src: p("dsc00033"), alt: "Oceanside Dermatology & Aesthetics storefront on Hawthorne Blvd", title: "On Hawthorne Blvd", topic: "building" },
+  { src: p("dsc-9369"), alt: "Dr. Sandhu treating a patient with a laser", title: "Precise treatments", topic: "care" },
+  { src: p("dsc-9254"), alt: "Team member and Dr. Sandhu sharing a laugh in the hallway", title: "Working together", topic: "team" },
+  { src: p("dsc-9097"), alt: "Front desk with the Oceanside logo and a team member at work", title: "Easy check-in", topic: "practice" },
+  { src: p("dsc-9178"), alt: "Dr. Sandhu examining a patient's face", title: "A closer look", topic: "care" },
+  { src: p("dsc00015"), alt: "Entrance to the Oceanside Dermatology & Aesthetics office", title: "Our entrance", topic: "building" },
+  { src: p("dsc-9148"), alt: "Dr. Sandhu smiling while talking with a patient", title: "Relaxed visits", topic: "care" },
+  { src: p("dsc-9297"), alt: "Dr. Sandhu and a team member reviewing notes on a tablet", title: "Here to help", topic: "team" },
+  { src: p("dsc-9093"), alt: "Team member at the reception desk", title: "Friendly faces", topic: "practice" },
+  { src: p("dsc-9326"), alt: "Laser treatment room with Dr. Sandhu and her assistant", title: "Our treatment room", topic: "care" },
+  { src: p("dsc00010"), alt: "Oceanside Dermatology & Aesthetics building from the parking lot", title: "Easy parking", topic: "building" },
+  { src: p("dsc-9333"), alt: "Dr. Sandhu preparing a laser treatment", title: "Thorough care", topic: "care" },
+  { src: p("dsc00003"), alt: "Glass front of the Oceanside Dermatology & Aesthetics office", title: "Find us in Torrance", topic: "building" },
 ];

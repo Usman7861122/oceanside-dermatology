@@ -105,9 +105,9 @@ function MegaMenu({ appointmentHref, onClose }: { appointmentHref: string; onClo
       <div className="flex flex-col">
         <AnimatePresence mode="wait" initial={false}>
           <motion.img
-            key={cat.image}
-            src={cat.image}
-            alt={cat.imageAlt}
+            key={cat.menuImage ?? cat.image}
+            src={cat.menuImage ?? cat.image}
+            alt={cat.menuImageAlt ?? cat.imageAlt}
             width={600}
             height={600}
             initial={reduce ? false : { opacity: 0, scale: 1.03 }}

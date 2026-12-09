@@ -3,6 +3,12 @@
 // glass card on the right.
 import Testimonials from "../../islands/Testimonials";
 import { testimonials, reviewsSummary } from "../../data/site";
+
+interface Props { portrait?: string; portraitAlt?: string }
+const {
+  portrait = "/images/practice/patient-stories.webp",
+  portraitAlt = "Dr. Sophia Sandhu smiling in her Torrance exam room",
+} = Astro.props;
 ---
 <section id="testimonials" class="testi-marble relative isolate overflow-hidden py-24 text-white sm:py-32">
   <!-- Soft gold glow behind the portrait -->
@@ -14,8 +20,8 @@ import { testimonials, reviewsSummary } from "../../data/site";
       <div class="testi-frame absolute inset-0 rounded-[var(--radius-photo)] border border-gold/60" aria-hidden="true"></div>
       <div class="relative overflow-hidden rounded-[var(--radius-photo)] shadow-[0_50px_90px_-40px_rgb(0_0_0/0.7)]">
         <img
-          src="/images/practice/patient-stories.webp"
-          alt="Dr. Sophia Sandhu smiling in her Torrance exam room"
+          src={portrait}
+          alt={portraitAlt}
           width="1100"
           height="1100"
           loading="lazy"

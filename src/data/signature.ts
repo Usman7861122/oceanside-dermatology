@@ -4,7 +4,7 @@ import type { TreatmentSlide } from "../islands/SignatureSlider";
 export const signatureSlides: TreatmentSlide[] = [
   {
     name: "Botox",
-    title: "Botox & Dysport",
+    title: "Botox",
     description:
       "Soften frown lines and crow’s feet with precise, conservative dosing, so you look rested, refreshed and still like yourself.",
     image: "/images/signature/botox.webp",

@@ -11,6 +11,7 @@ export default defineConfig({
   integrations: [react(), sitemap({ filter: (page) => !page.includes('/home-2') })],
   // Keep the old site's doctor page address working.
   redirects: {
+    '/cosmetic-dermatology/botox-and-dysport': '/cosmetic-dermatology/botox',
     '/meet-our-doctor': '/dr-sophia-sandhu',
     '/terms-conditions': '/terms',
     '/privacy-policy': '/privacy',

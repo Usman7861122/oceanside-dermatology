@@ -63,6 +63,7 @@ export default function GalleryLighthouse({ photos, topics }: Props) {
         key={filter}
         items={items}
         columns={columns}
+        aspect="3 / 2"
         gap={columns === 2 ? 8 : 14}
         origin="top-left"
         sweepDuration={9000}

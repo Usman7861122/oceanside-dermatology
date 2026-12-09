@@ -39,7 +39,7 @@ export const services: Service[] = [
     alt: "Smiling woman with smooth, radiant skin framing her face with her hands",
     summary:
       "Less is more. Subtle results that enhance your natural beauty, never change it.",
-    treatments: ["Botox and Dysport", "Restylane and RHA fillers", "Sculptra", "PRP for hair loss"],
+    treatments: ["Botox", "Restylane and RHA fillers", "Sculptra", "PRP for hair loss"],
     href: "/cosmetic-dermatology",
   },
   {

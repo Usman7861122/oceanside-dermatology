@@ -54,7 +54,7 @@ export const categoryContent: Record<string, {
     accent: "in Torrance, CA",
     lede: "Less is more. Natural beauty, thoughtfully enhanced.",
     description:
-      "Cosmetic dermatology in Torrance, CA: Botox and Dysport, fillers, Sculptra, lasers, IPL, microneedling, peels, scar treatment and growth removal by a board-certified dermatologist.",
+      "Cosmetic dermatology in Torrance, CA: Botox, fillers, Sculptra, lasers, IPL, microneedling, peels, scar treatment and growth removal by a board-certified dermatologist.",
     image: "/images/services/index/cosmetic-hero.webp",
     imageAlt: "Woman with smooth, glowing skin",
     introTitle: "Natural beauty,",
@@ -284,9 +284,9 @@ export const groupContent: Record<string, {
     accent: "in Torrance, CA",
     headTitle: "Refreshed,",
     headAccent: "never changed",
-    lede: "Botox and Dysport, hyaluronic acid fillers and Sculptra, with a natural touch.",
+    lede: "Botox, hyaluronic acid fillers and Sculptra, with a natural touch.",
     description:
-      "Botox, Dysport, Restylane and RHA fillers and Sculptra in Torrance, CA by a board-certified dermatologist.",
+      "Botox, Restylane and RHA fillers and Sculptra in Torrance, CA by a board-certified dermatologist.",
     image: "/images/services/index/cosmetic-injectables-hero.webp",
     imageAlt: "Mature woman with smooth skin touching her forehead",
     intro: [
