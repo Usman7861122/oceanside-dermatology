@@ -8,9 +8,10 @@ import tailwindcss from '@tailwindcss/vite';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://www.oceansidederm.com',
-  integrations: [react(), sitemap({ filter: (page) => !page.includes('/home-2') })],
+  integrations: [react(), sitemap()],
   // Keep the old site's doctor page address working.
   redirects: {
+    '/home-2': '/',
     '/cosmetic-dermatology/botox-and-dysport': '/cosmetic-dermatology/botox',
     '/meet-our-doctor': '/dr-sophia-sandhu',
     '/terms-conditions': '/terms',
