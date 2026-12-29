@@ -28,9 +28,16 @@ export const doctor = {
 };
 
 export const stats = [
-  { value: "FAAD", label: "Board-certified Fellow of the American Academy of Dermatology" },
+  { value: "ABD", label: "Board certified by the American Board of Dermatology" },
+  { value: "FAAD", label: "Fellow of the American Academy of Dermatology" },
   { value: "Chief Resident", label: "Dermatology residency, Harbor-UCLA Medical Center" },
   { value: "3 languages", label: "English · Spanish · Punjabi" },
+];
+
+// Two separate credentials: the ABD certifies, the AAD grants fellowship.
+export const certifications = [
+  { mark: "ABD", status: "Board certified by the", org: "American Board of Dermatology", logo: "/images/credentials/abd.png" },
+  { mark: "AAD", status: "Fellow of the", org: "American Academy of Dermatology", logo: "/images/credentials/aad.png" },
 ];
 
 export const credentials = {

@@ -70,7 +70,7 @@ export const privacy: LegalDoc = {
     {
       id: "third-party",
       title: "Links and third-party content",
-      body: ["Our site links to other sites, such as Google Maps and Google reviews. Those sites have their own privacy policies. The map on our Contact page loads from Google only after you choose to show it, or if you have allowed marketing cookies."],
+      body: ["Our site links to other sites, such as Google Maps and Google reviews. Those sites have their own privacy policies. The map on our Contact page loads from Google only after you choose to show it, or if you have allowed marketing cookies.", "The message button on our pages is provided by Klara, a patient messaging service. It loads on every page, and messages you send there go through Klara."],
     },
     {
       id: "security",

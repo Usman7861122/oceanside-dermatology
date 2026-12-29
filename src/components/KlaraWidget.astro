@@ -1,0 +1,18 @@
+---
+// Klara patient messenger, on every page (loaded last, before </body>). Code supplied by the practice.
+---
+<script is:inline>
+  window.klaraWidget = window.klaraWidget || [];
+  window.klaraWidget.push(["setWidgetId", "2fae87da-170d-4d0c-a354-825db54ff138"]);
+</script>
+<script is:inline src="https://s3.amazonaws.com/widget-frontend.klara.com/bundle.js" async></script>
+
+<style is:global>
+  /* Below 1024px the Call / Appointment bar sits at the bottom, so lift the messenger above it. */
+  @media (max-width: 1023.98px) {
+    body > iframe[title="Message Us"] {
+      bottom: 3.5rem !important;
+      max-height: calc(100dvh - 3.5rem) !important;
+    }
+  }
+</style>

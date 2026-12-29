@@ -9,6 +9,7 @@ const badges = [
   { mark: "UCLA", note: "B.S., College Honors" },
   { mark: "Harbor-UCLA", note: "Chief Resident" },
   { mark: "UCSF", note: "WDS Mentorship Award" },
+  { mark: "ABD", note: "Board Certified" },
   { mark: "AAD", note: "Fellow, FAAD" },
   { mark: "ASDS", note: "Member" },
 ];
@@ -52,7 +53,7 @@ const badges = [
         </p>
       </div>
 
-      <ul class="mt-12 flex flex-wrap gap-x-8 gap-y-8 sm:grid sm:grid-cols-5 sm:gap-x-3" data-reveal style="--reveal-delay:300ms">
+      <ul class="mt-12 grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3" data-reveal style="--reveal-delay:300ms">
         {badges.map((b) => (
           <li class="group/badge flex flex-col items-center text-center">
             <span class="whitespace-nowrap font-display text-[1.2rem] leading-none text-ink transition-colors duration-500 group-hover/badge:text-gold">{b.mark}</span>

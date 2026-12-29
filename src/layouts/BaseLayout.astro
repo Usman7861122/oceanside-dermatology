@@ -4,6 +4,7 @@ import Header from "../islands/Header";
 import Footer from "../components/Footer.astro";
 import MobileBar from "../components/MobileBar.astro";
 import CookieBanner from "../components/CookieBanner.astro";
+import KlaraWidget from "../components/KlaraWidget.astro";
 import { site, nav } from "../data/site";
 
 interface Props { title?: string; description?: string; image?: string; noindex?: boolean }
@@ -86,5 +87,6 @@ const schema = {
         row.querySelector("[data-today-tag]")?.classList.remove("hidden");
       });
     </script>
+    <KlaraWidget />
   </body>
 </html>
