@@ -25,8 +25,8 @@ export const site = {
     { days: "Saturday – Sunday", time: "Closed", dayNums: [6, 0] },
   ],
   languages: ["English", "Spanish", "Punjabi"],
-  // Every appointment button points here. Change it once when the booking form is connected.
-  appointmentHref: "/contact#request",
+  // Every appointment button points here: the practice's Klara scheduling page.
+  appointmentHref: "https://l.klara.com/YCjc9k8Lh9SRWN3F",
 };
 
 export const nav = [
