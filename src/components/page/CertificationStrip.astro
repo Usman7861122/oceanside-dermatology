@@ -1,25 +1,25 @@
 ---
 // Board certification and fellowship, side by side.
-// To show an official logo, save it at the `logo` path in data/about.ts (public folder).
-// Until that file exists, the letters are shown in its place.
+// Official logos from the practice's old site. They are light gray, so they need this dark background.
+// The letters show only if a logo file is missing.
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { certifications } from "../../data/about";
 
 const items = certifications.map((c) => ({ ...c, hasLogo: existsSync(join(process.cwd(), "public", c.logo)) }));
 ---
-<ul class="m-0 mt-12 grid list-none gap-px overflow-hidden rounded-[var(--radius-photo)] border border-line bg-line p-0 sm:grid-cols-2" aria-label="Board certification and AAD fellow status" data-reveal>
+<ul class="m-0 mt-12 grid list-none gap-px overflow-hidden rounded-[var(--radius-photo)] border border-ink bg-[#33454b] p-0 sm:grid-cols-2" aria-label="Board certification and AAD fellow status" data-reveal>
   {items.map((c) => (
-    <li class="group relative flex flex-col items-center bg-white px-6 py-9 text-center">
+    <li class="group relative flex flex-col items-center bg-ink px-6 py-10 text-center">
       <span class="absolute left-0 top-0 h-px w-0 bg-gold transition-all duration-700 [transition-timing-function:var(--ease-tide)] group-hover:w-full" aria-hidden="true"></span>
-      <span class="flex h-20 items-center justify-center">
+      <span class="flex h-32 items-center justify-center">
         {c.hasLogo
-          ? <img src={c.logo} alt={`${c.org} logo`} loading="lazy" class="max-h-20 w-auto max-w-[13rem] object-contain" />
-          : <span class="font-display text-[2.8rem] leading-none text-ink transition-colors duration-500 group-hover:text-gold" aria-hidden="true">{c.mark}</span>}
+          ? <img src={c.logo} alt={`${c.org} logo`} loading="lazy" class="max-h-32 w-auto max-w-[min(100%,15rem)] object-contain" />
+          : <span class="font-display text-[2.8rem] leading-none text-white transition-colors duration-500 group-hover:text-gold" aria-hidden="true">{c.mark}</span>}
       </span>
       <span class="mt-5 block h-px w-8 bg-gold/70 transition-all duration-500 group-hover:w-14" aria-hidden="true"></span>
-      <span class="mt-5 block text-[0.7rem] font-medium tracking-[0.2em] uppercase text-gold">{c.status}</span>
-      <span class="mt-2 block max-w-[15rem] text-[0.98rem] text-ink">{c.org}</span>
+      <span class="mt-5 block text-[0.7rem] font-medium tracking-[0.2em] uppercase text-gold-soft">{c.status}</span>
+      <span class="mt-2 block max-w-[15rem] text-[0.98rem] text-white/85">{c.org}</span>
     </li>
   ))}
 </ul>
