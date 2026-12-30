@@ -1,0 +1,46 @@
+name: Deploy to S3
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # AWS login without stored keys (OIDC)
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false   # queue, never stop a deploy half-way
+
+env:
+  AWS_ROLE_ARN: arn:aws:iam::408421298613:role/github-deploy-oceanside
+  AWS_REGION: us-east-1
+  S3_TARGET: s3://oceanside-website/dist   # CloudFront serves from /dist; the role can only write here
+  CF_DISTRIBUTION: E2R44346TFGSWX
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      # Hashed build files never change, so cache them for a year.
+      - name: Upload _astro
+        run: aws s3 sync dist/_astro "$S3_TARGET/_astro" --delete --cache-control "public,max-age=31536000,immutable"
+      # Everything else (pages, images, video) is re-checked often.
+      - name: Upload pages and images
+        run: aws s3 sync dist "$S3_TARGET" --delete --exclude "_astro/*" --cache-control "public,max-age=300"
+      - name: Clear CDN cache
+        run: aws cloudfront create-invalidation --distribution-id "$CF_DISTRIBUTION" --paths "/*"
